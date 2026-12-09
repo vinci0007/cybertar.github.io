@@ -6,364 +6,363 @@
 <description>Trending papers on HuggingFace, curated by Cybertar.</description>
 <language>en</language>
 <generator>Cybertar RSS Generator</generator>
-<lastBuildDate>Wed, 09 Dec 2026 08:52:10 +0000</lastBuildDate>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<lastBuildDate>Wed, 09 Dec 2026 19:13:27 +0000</lastBuildDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <atom:link href="https://cybertar.youngood.tech/feeds/rss/huggingface-papers-trending.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
 <link>https://huggingface.co/papers/2612.02442</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.02442</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Yif29  A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow s</p>]]></description>
 </item>
 <item>
 <title>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</title>
 <link>https://huggingface.co/papers/2612.05429</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.05429</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by jt-zhang  Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interact</p>]]></description>
 </item>
 <item>
 <title>Nanolize Code with Agents</title>
 <link>https://huggingface.co/papers/2612.10354</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.10354</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by AaronHuangWei  Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading direc</p>]]></description>
 </item>
 <item>
 <title>Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</title>
 <link>https://huggingface.co/papers/2612.02332</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.02332</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by zhiyuanhucs  We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actio</p>]]></description>
-</item>
-<item>
-<title>The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction</title>
-<link>https://huggingface.co/papers/2609.18063</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2609.18063</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by bupalinyu  Edge0 enables efficient mixture-of-experts inference on consumer hardware by predicting expert routing ahead of time and using recovery adapters to maintain quality with minimal active memory. Edge0 · Published on Se</p>]]></description>
 </item>
 <item>
 <title>TradingAgents: Multi-Agents LLM Financial Trading Framework</title>
 <link>https://huggingface.co/papers/2412.20138</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2412.20138</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio. 4 authors · Published on Dec 28, 2024 Upvote 177 GitHub 126k a</p>]]></description>
+</item>
+<item>
+<title>The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction</title>
+<link>https://huggingface.co/papers/2609.18063</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2609.18063</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by bupalinyu  Edge0 enables efficient mixture-of-experts inference on consumer hardware by predicting expert routing ahead of time and using recovery adapters to maintain quality with minimal active memory. Edge0 · Published on Se</p>]]></description>
 </item>
 <item>
 <title>Harness^2: Recursive Agent Harnessing for an Open World</title>
 <link>https://huggingface.co/papers/2610.14224</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2610.14224</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by ruiyaox  Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers. Google · Published on Oct</p>]]></description>
+</item>
+<item>
+<title>AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
+<link>https://huggingface.co/papers/2612.13684</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.13684</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by jiaqili3  AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multili</p>]]></description>
+</item>
+<item>
+<title>WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</title>
+<link>https://huggingface.co/papers/2612.13700</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.13700</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by TaobaoTmall-AlgorithmProducts  WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions a</p>]]></description>
 </item>
 <item>
 <title>Efficient Memory Management for Large Language Model Serving with
   PagedAttention</title>
 <link>https://huggingface.co/papers/2309.06180</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2309.06180</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by akhaliq  PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache. 9 authors · Published on Sep 12, 2023 Upvote 81 GitHub </p>]]></description>
 </item>
 <item>
 <title>PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing</title>
 <link>https://huggingface.co/papers/2612.04209</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.04209</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by ChengCui  PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the r</p>]]></description>
+</item>
+<item>
+<title>nanoMuse: An Open-Source Personal Agent for Every Device You Own</title>
+<link>https://huggingface.co/papers/2610.08699</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2610.08699</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by lgy0404  Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed,</p>]]></description>
 </item>
 <item>
 <title>OpenDevin: An Open Platform for AI Software Developers as Generalist
   Agents</title>
 <link>https://huggingface.co/papers/2407.16741</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2407.16741</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by akhaliq  OpenDevin is a platform for developing AI agents that interact with the world by writing code, using command lines, and browsing the web, with support for multiple agents and evaluation benchmarks. 24 authors · Publish</p>]]></description>
-</item>
-<item>
-<title>nanoMuse: An Open-Source Personal Agent for Every Device You Own</title>
-<link>https://huggingface.co/papers/2610.08699</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2610.08699</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by lgy0404  Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed,</p>]]></description>
-</item>
-<item>
-<title>BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation</title>
-<link>https://huggingface.co/papers/2612.04855</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.04855</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by weikaih  BLIP-3D unifies text-to-3D, image-to-3D, and multi-view-to-3D generation by conditioning a shared native 3D generator on vision-language and dense visual representations, with dense visual features improving geometry a</p>]]></description>
-</item>
-<item>
-<title>PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing</title>
-<link>https://huggingface.co/papers/2604.05018</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2604.05018</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations. 4</p>]]></description>
 </item>
 <item>
 <title>SmolDocling: An ultra-compact vision-language model for end-to-end
   multi-modal document conversion</title>
 <link>https://huggingface.co/papers/2503.11576</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2503.11576</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by andito  SmolDocling is a compact vision-language model that performs end-to-end document conversion with robust performance across various document types using 256M parameters and a new markup format. IBM Granite · Published on</p>]]></description>
 </item>
 <item>
-<title>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
-<link>https://huggingface.co/papers/2612.11222</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.11222</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by enrue1893  A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities. NAVER AI Lab · Published on Dec 7, 2026</p>]]></description>
+<title>BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation</title>
+<link>https://huggingface.co/papers/2612.04855</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.04855</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by weikaih  BLIP-3D unifies text-to-3D, image-to-3D, and multi-view-to-3D generation by conditioning a shared native 3D generator on vision-language and dense visual representations, with dense visual features improving geometry a</p>]]></description>
 </item>
 <item>
-<title>Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory</title>
-<link>https://huggingface.co/papers/2504.19413</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2504.19413</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by akhaliq  Mem0, a memory-centric architecture with graph-based memory, enhances long-term conversational coherence in LLMs by efficiently extracting, consolidating, and retrieving information, outperforming existing memory syste</p>]]></description>
+<title>Armil: Verifiable Recursive Self-Improvement of AI Infrastructure</title>
+<link>https://huggingface.co/papers/2612.11567</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.11567</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by INTOSYN-AI  A system that independently verifies and automatically promotes a language model's self-optimizations of its own execution stack prevents silent numerical faults and safely compounds speed improvements across genera</p>]]></description>
 </item>
 <item>
 <title>ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration</title>
 <link>https://huggingface.co/papers/2605.03042</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2605.03042</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by RuofengYang  ARIS is an open-source research harness that uses cross-model adversarial collaboration to ensure reliable long-term research outcomes through coordinated execution, orchestration, and assurance layers. Shanghai Ji</p>]]></description>
 </item>
 <item>
-<title>RAG-Anything: All-in-One RAG Framework</title>
-<link>https://huggingface.co/papers/2510.12323</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2510.12323</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Rbin  RAG-Anything is a unified framework that enhances multimodal knowledge retrieval by integrating cross-modal relationships and semantic matching, outperforming existing methods on complex benchmarks. Data Intelligence Lab@</p>]]></description>
+<title>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
+<link>https://huggingface.co/papers/2612.11222</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.11222</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by enrue1893  A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities. NAVER AI Lab · Published on Dec 7, 2026</p>]]></description>
 </item>
 <item>
-<title>LoopMax: Aggressive Speculative Decoding for Looped Transformers</title>
-<link>https://huggingface.co/papers/2612.11533</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.11533</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by haiquanlu  LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yie</p>]]></description>
+<title>PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing</title>
+<link>https://huggingface.co/papers/2604.05018</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2604.05018</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations. 4</p>]]></description>
 </item>
 <item>
-<title>SkillOpt: Executive Strategy for Self-Evolving Agent Skills</title>
-<link>https://huggingface.co/papers/2605.23904</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2605.23904</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  SkillOpt introduces a systematic text-space optimizer for agent skills that trains skills as external agent state with stable updates and zero deployment inference overhead, achieving superior performance across multip</p>]]></description>
+<title>Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory</title>
+<link>https://huggingface.co/papers/2504.19413</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2504.19413</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by akhaliq  Mem0, a memory-centric architecture with graph-based memory, enhances long-term conversational coherence in LLMs by efficiently extracting, consolidating, and retrieving information, outperforming existing memory syste</p>]]></description>
 </item>
 <item>
-<title>Unlimited OCR Works</title>
-<link>https://huggingface.co/papers/2606.23050</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2606.23050</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  Unlimited OCR introduces Reference Sliding Window Attention to eliminate growing memory consumption during long-sequence OCR tasks, enabling efficient transcription of multiple pages in a single forward pass. BAIDU · P</p>]]></description>
+<title>Inverse VFX: Recovering Executable Effect Trees from Text and Video</title>
+<link>https://huggingface.co/papers/2612.03822</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.03822</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by zbhpku  Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and lar</p>]]></description>
 </item>
 <item>
 <title>MinerU2.5: A Decoupled Vision-Language Model for Efficient
   High-Resolution Document Parsing</title>
 <link>https://huggingface.co/papers/2509.22186</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2509.22186</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  MinerU2.5, a 1.2B-parameter document parsing vision-language model, achieves state-of-the-art recognition accuracy with computational efficiency through a coarse-to-fine parsing strategy. 61 authors · Published on Sep </p>]]></description>
 </item>
 <item>
-<title>PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization</title>
-<link>https://huggingface.co/papers/2612.02018</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.02018</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by ShifengLiu  A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation. TongyiLab · Published on Dec 1, 2026 Upvote 44</p>]]></description>
+<title>RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research</title>
+<link>https://huggingface.co/papers/2612.12838</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.12838</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by richardxp888  A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short. University of North Carolina at Cha</p>]]></description>
 </item>
 <item>
-<title>Kronos: A Foundation Model for the Language of Financial Markets</title>
-<link>https://huggingface.co/papers/2508.02739</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2508.02739</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset. 7 authors · Publ</p>]]></description>
-</item>
-<item>
-<title>HuggingFace's Transformers: State-of-the-art Natural Language Processing</title>
-<link>https://huggingface.co/papers/1910.03771</link>
-<guid isPermaLink="true">https://huggingface.co/papers/1910.03771</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Transformers library provides state-of-the-art Transformer architectures and pretrained models for natural language processing tasks with a unified API and emphasis on extensibility and robust deployment. Hugging Face · Published on Oct 9, </p>]]></description>
-</item>
-<item>
-<title>Very Large-Scale Multi-Agent Simulation in AgentScope</title>
-<link>https://huggingface.co/papers/2407.17789</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2407.17789</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by akhaliq  Enhancements to the AgentScope platform improve scalability, efficiency, and ease of use for large-scale multi-agent simulations through distributed mechanisms, flexible environments, and user-friendly tools. 8 authors</p>]]></description>
+<title>LoopViM: Looped Visual Memory Transformer</title>
+<link>https://huggingface.co/papers/2612.11715</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.11715</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by rover-xingyu  Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer </p>]]></description>
 </item>
 <item>
 <title>AgentScope 1.0: A Developer-Centric Framework for Building Agentic
   Applications</title>
 <link>https://huggingface.co/papers/2508.16279</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2508.16279</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  AgentScope enhances agentic applications by providing flexible tool-based interactions, unified interfaces, and advanced infrastructure based on the ReAct paradigm, supporting efficient and safe development and deploym</p>]]></description>
 </item>
 <item>
-<title>Inverse VFX: Recovering Executable Effect Trees from Text and Video</title>
-<link>https://huggingface.co/papers/2612.03822</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.03822</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by zbhpku  Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and lar</p>]]></description>
+<title>LoopMax: Aggressive Speculative Decoding for Looped Transformers</title>
+<link>https://huggingface.co/papers/2612.11533</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.11533</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by haiquanlu  LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yie</p>]]></description>
 </item>
 <item>
-<title>USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</title>
-<link>https://huggingface.co/papers/2612.03411</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.03411</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by xingyoujun  Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object i</p>]]></description>
+<title>SkillOpt: Executive Strategy for Self-Evolving Agent Skills</title>
+<link>https://huggingface.co/papers/2605.23904</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2605.23904</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  SkillOpt introduces a systematic text-space optimizer for agent skills that trains skills as external agent state with stable updates and zero deployment inference overhead, achieving superior performance across multip</p>]]></description>
 </item>
 <item>
-<title>Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget</title>
-<link>https://huggingface.co/papers/2612.00985</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.00985</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by henryht11111  Graphical user interface (GUI) agents operating on real mobile devices require accurate visual grounding under tight compute and resolution budgets. Standard vision-language models (VLMs) formulate click localizat</p>]]></description>
+<title>Very Large-Scale Multi-Agent Simulation in AgentScope</title>
+<link>https://huggingface.co/papers/2407.17789</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2407.17789</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by akhaliq  Enhancements to the AgentScope platform improve scalability, efficiency, and ease of use for large-scale multi-agent simulations through distributed mechanisms, flexible environments, and user-friendly tools. 8 authors</p>]]></description>
 </item>
 <item>
-<title>Native and Compact Structured Latents for 3D Generation</title>
-<link>https://huggingface.co/papers/2512.14692</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2512.14692</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>A new sparse voxel representation called O-Voxel enables high-quality 3D generative modeling with efficient inference and robust topology handling. Microsoft · Published on Dec 16, 2025 Upvote 11 GitHub 13.6k arXiv Page  A new sparse voxel </p>]]></description>
+<title>RAG-Anything: All-in-One RAG Framework</title>
+<link>https://huggingface.co/papers/2510.12323</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2510.12323</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Rbin  RAG-Anything is a unified framework that enhances multimodal knowledge retrieval by integrating cross-modal relationships and semantic matching, outperforming existing methods on complex benchmarks. Data Intelligence Lab@</p>]]></description>
+</item>
+<item>
+<title>HuggingFace's Transformers: State-of-the-art Natural Language Processing</title>
+<link>https://huggingface.co/papers/1910.03771</link>
+<guid isPermaLink="true">https://huggingface.co/papers/1910.03771</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Transformers library provides state-of-the-art Transformer architectures and pretrained models for natural language processing tasks with a unified API and emphasis on extensibility and robust deployment. Hugging Face · Published on Oct 9, </p>]]></description>
+</item>
+<item>
+<title>Kronos: A Foundation Model for the Language of Financial Markets</title>
+<link>https://huggingface.co/papers/2508.02739</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2508.02739</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset. 7 authors · Publ</p>]]></description>
+</item>
+<item>
+<title>Unlimited OCR Works</title>
+<link>https://huggingface.co/papers/2606.23050</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2606.23050</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  Unlimited OCR introduces Reference Sliding Window Attention to eliminate growing memory consumption during long-sequence OCR tasks, enabling efficient transcription of multiple pages in a single forward pass. BAIDU · P</p>]]></description>
 </item>
 <item>
 <title>Code Any Shape: Feedforward 3D Program Generation from a Single Image</title>
 <link>https://huggingface.co/papers/2612.11712</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.11712</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Dyfcalid  Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of para</p>]]></description>
 </item>
 <item>
-<title>Reconsolidatable Streaming 3D Reconstruction</title>
-<link>https://huggingface.co/papers/2611.36099</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2611.36099</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Lin-Zhuo  A streaming reconstruction model can correct accumulated drift by periodically reprocessing selected keyframes with bidirectional attention and updating its KV cache, avoiding offline refinement. Robbyant · Published </p>]]></description>
+<title>Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget</title>
+<link>https://huggingface.co/papers/2612.00985</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.00985</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by henryht11111  Graphical user interface (GUI) agents operating on real mobile devices require accurate visual grounding under tight compute and resolution budgets. Standard vision-language models (VLMs) formulate click localizat</p>]]></description>
+</item>
+<item>
+<title>USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</title>
+<link>https://huggingface.co/papers/2612.03411</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.03411</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by xingyoujun  Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object i</p>]]></description>
+</item>
+<item>
+<title>Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model</title>
+<link>https://huggingface.co/papers/2612.12517</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.12517</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by BitKnight  A full-duplex audio-language model that reasons privately while speaking clause-by-clause improves spoken question answering accuracy and reduces retractions with minimal added latency. Adventists.ai · Published on D</p>]]></description>
+</item>
+<item>
+<title>PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization</title>
+<link>https://huggingface.co/papers/2612.02018</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.02018</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by ShifengLiu  A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation. TongyiLab · Published on Dec 1, 2026 Upvote 44</p>]]></description>
+</item>
+<item>
+<title>PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</title>
+<link>https://huggingface.co/papers/2612.11717</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.11717</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Yujie0012  PointSplatV2 is a query-based feed-forward framework that reconstructs compact and temporally stable 4D Gaussian representations from multi-view temporal observations using latent-field cross-attention and a boundary</p>]]></description>
+</item>
+<item>
+<title>Native and Compact Structured Latents for 3D Generation</title>
+<link>https://huggingface.co/papers/2512.14692</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2512.14692</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>A new sparse voxel representation called O-Voxel enables high-quality 3D generative modeling with efficient inference and robust topology handling. Microsoft · Published on Dec 16, 2025 Upvote 11 GitHub 13.6k arXiv Page  A new sparse voxel </p>]]></description>
 </item>
 <item>
 <title>WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling</title>
 <link>https://huggingface.co/papers/2612.11702</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2612.11702</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Drexubery  Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this</p>]]></description>
-</item>
-<item>
-<title>Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</title>
-<link>https://huggingface.co/papers/2612.02557</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.02557</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by hbh123  We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tion</p>]]></description>
 </item>
 <item>
 <title>OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation</title>
 <link>https://huggingface.co/papers/2410.17799</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2410.17799</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>A novel GPT-based model, OmniFlatten, enables real-time natural full-duplex spoken dialogue through a multi-stage post-training technique that integrates speech and text without altering the original model's architecture. 9 authors · Publis</p>]]></description>
+</item>
+<item>
+<title>Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</title>
+<link>https://huggingface.co/papers/2612.02557</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.02557</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by hbh123  We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tion</p>]]></description>
+</item>
+<item>
+<title>Reconsolidatable Streaming 3D Reconstruction</title>
+<link>https://huggingface.co/papers/2611.36099</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2611.36099</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Lin-Zhuo  A streaming reconstruction model can correct accumulated drift by periodically reprocessing selected keyframes with bidirectional attention and updating its KV cache, avoiding offline refinement. Robbyant · Published </p>]]></description>
 </item>
 <item>
 <title>TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents</title>
 <link>https://huggingface.co/papers/2610.22732</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2610.22732</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by aaronjli  TokenEconomizer reduces recurring token costs of coding agents across sequential real-world tasks by pruning irrelevant tools, injecting micro-skills, and interrupting failure loops. Microsoft Research · Published on </p>]]></description>
 </item>
 <item>
-<title>Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</title>
-<link>https://huggingface.co/papers/2612.02428</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.02428</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by asdfo123  Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and </p>]]></description>
+<title>MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</title>
+<link>https://huggingface.co/papers/2612.13005</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.13005</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by mkxdxd  Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserve</p>]]></description>
 </item>
 <item>
 <title>Ultralytics YOLO26: Unified Real-Time End-to-End Vision Models</title>
 <link>https://huggingface.co/papers/2606.03748</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2606.03748</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by nielsr  YOLO26 addresses real-time vision challenges through a unified model family with NMS-free inference, improved training strategies, and multi-task capabilities spanning detection, segmentation, and pose estimation. Ultra</p>]]></description>
-</item>
-<item>
-<title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
-<link>https://huggingface.co/papers/2612.04362</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.04362</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by Sunboy0617  Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce Embodi</p>]]></description>
-</item>
-<item>
-<title>TensorLean: Formal Verification of Production GPU Kernels</title>
-<link>https://huggingface.co/papers/2612.05654</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.05654</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by xiaoqiangheye  GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises corre</p>]]></description>
-</item>
-<item>
-<title>Recurloop Transformer: Superposition Across Depth and Tokens</title>
-<link>https://huggingface.co/papers/2612.03907</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.03907</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by USTCKevinF  Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natur</p>]]></description>
-</item>
-<item>
-<title>MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos</title>
-<link>https://huggingface.co/papers/2611.21339</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2611.21339</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by yunyangge  Streaming video generation must sustain quality beyond the training horizon while handling self-generated history and growing cache costs. To address these challenges, we present MovieRoll, a base-to-distilled framew</p>]]></description>
-</item>
-<item>
-<title>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</title>
-<link>https://huggingface.co/papers/2612.05086</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2612.05086</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by geonyoung-park  Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading a</p>]]></description>
-</item>
-<item>
-<title>Geometric Context Transformer for Streaming 3D Reconstruction</title>
-<link>https://huggingface.co/papers/2604.14141</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2604.14141</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by nielsr  LingBot-Map is a feed-forward 3D foundation model that reconstructs scenes from video streams using a geometric context transformer architecture with specialized attention mechanisms for coordinate grounding, dense geom</p>]]></description>
-</item>
-<item>
-<title>SmolVLA: A Vision-Language-Action Model for Affordable and Efficient
-  Robotics</title>
-<link>https://huggingface.co/papers/2506.01844</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2506.01844</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by andito  SmolVLA is a compact, efficient vision-language-action model that achieves competitive performance at reduced computational costs and can be deployed on consumer-grade hardware. 14 authors · Published on Jun 2, 2025 Upv</p>]]></description>
-</item>
-<item>
-<title>Bitnet.cpp: Efficient Edge Inference for Ternary LLMs</title>
-<link>https://huggingface.co/papers/2502.11880</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2502.11880</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Bitnet.cpp enhances edge inference for ternary LLMs using a novel mixed-precision matrix multiplication library, achieving significant speed improvements over baselines. 10 authors · Published on Feb 17, 2025 Upvote 22 GitHub 42.8k arXiv Pa</p>]]></description>
-</item>
-<item>
-<title>Qwen3-TTS Technical Report</title>
-<link>https://huggingface.co/papers/2601.15621</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2601.15621</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by taesiri  The Qwen3-TTS series presents advanced multilingual text-to-speech models with voice cloning and controllable speech generation capabilities, utilizing dual-track LM architecture and specialized speech tokenizers for e</p>]]></description>
-</item>
-<item>
-<title>LittleBit: Ultra Low-Bit Quantization via Latent Factorization</title>
-<link>https://huggingface.co/papers/2506.13771</link>
-<guid isPermaLink="true">https://huggingface.co/papers/2506.13771</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
-<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>LittleBit is a novel method for extreme compression of large language models using low-rank factorization and multi-scale compensation, achieving significant memory reduction and performance in sub-1-bit quantization. 4 authors · Published </p>]]></description>
 </item>
 <item>
 <title>Zep: A Temporal Knowledge Graph Architecture for Agent Memory</title>
 <link>https://huggingface.co/papers/2501.13956</link>
 <guid isPermaLink="true">https://huggingface.co/papers/2501.13956</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:01 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
 <description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Zep, a memory layer service, outperforms MemGPT in the DMR benchmark and LongMemEval by excelling in dynamic knowledge integration and temporal reasoning, critical for enterprise use cases. 5 authors · Published on Jan 20, 2025 Upvote 19 Gi</p>]]></description>
+</item>
+<item>
+<title>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</title>
+<link>https://huggingface.co/papers/2612.09708</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.09708</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by yshenaw  A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealin</p>]]></description>
+</item>
+<item>
+<title>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</title>
+<link>https://huggingface.co/papers/2612.05086</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2612.05086</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Submitted by geonyoung-park  Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading a</p>]]></description>
+</item>
+<item>
+<title>Bitnet.cpp: Efficient Edge Inference for Ternary LLMs</title>
+<link>https://huggingface.co/papers/2502.11880</link>
+<guid isPermaLink="true">https://huggingface.co/papers/2502.11880</guid>
+<pubDate>Wed, 09 Dec 2026 19:13:18 +0000</pubDate>
+<description><![CDATA[<p><strong>Authors:</strong> Unknown</p><p>Bitnet.cpp enhances edge inference for ternary LLMs using a novel mixed-precision matrix multiplication library, achieving significant speed improvements over baselines. 10 authors · Published on Feb 17, 2025 Upvote 22 GitHub 42.8k arXiv Pa</p>]]></description>
 </item>
 </channel>
 </rss>
