@@ -5,8 +5,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "3,631",
-      "downloads": "66,827",
+      "likes": "3,729",
+      "downloads": "90,338",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "tags": [
         "transformers",
@@ -21,8 +21,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "10,457",
-      "downloads": "378,565",
+      "likes": "10,530",
+      "downloads": "403,520",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "tags": [
         "transformers",
@@ -37,8 +37,8 @@
       "description": "No description available",
       "task": "Unknown",
       "parameters": "Unknown",
-      "likes": "883",
-      "downloads": "0",
+      "likes": "1,170",
+      "downloads": "6,081",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "tags": [
         "vLLM",
@@ -53,8 +53,8 @@
       "description": "No description available",
       "task": "text-to-audio",
       "parameters": "Unknown",
-      "likes": "1,097",
-      "downloads": "9,008",
+      "likes": "1,118",
+      "downloads": "9,944",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "tags": [
         "ace-music",
@@ -69,8 +69,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "2,471",
-      "downloads": "5,480,647",
+      "likes": "2,484",
+      "downloads": "5,775,642",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "tags": [
         "gguf",
@@ -85,8 +85,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "4,225",
-      "downloads": "13,846,172",
+      "likes": "4,265",
+      "downloads": "14,535,156",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "tags": [
         "gguf",
@@ -101,8 +101,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "4,285",
-      "downloads": "34,959,868",
+      "likes": "4,301",
+      "downloads": "36,286,946",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "tags": [
         "gguf",
@@ -117,8 +117,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "696",
-      "downloads": "5,602",
+      "likes": "704",
+      "downloads": "6,181",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "tags": [
         "transformers",
@@ -129,124 +129,12 @@
       ]
     },
     {
-      "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "description": "No description available",
-      "task": "image-to-image",
-      "parameters": "Unknown",
-      "likes": "1,261",
-      "downloads": "431,816",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "ideogram",
-        "image-to-image",
-        "image-editing"
-      ]
-    },
-    {
-      "name": "ideogram-ai/Ideogram-4.6-dev",
-      "description": "No description available",
-      "task": "image-to-image",
-      "parameters": "Unknown",
-      "likes": "1,362",
-      "downloads": "9,175",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "tags": [
-        "diffusers",
-        "safetensors",
-        "image-to-image",
-        "image-editing",
-        "text-to-image"
-      ]
-    },
-    {
-      "name": "thinkingmachines/Inkling-2-Mini-Base",
-      "description": "No description available",
-      "task": "image-text-to-text",
-      "parameters": "Unknown",
-      "likes": "543",
-      "downloads": "8,236",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "inkling2_loop",
-        "image-text-to-text",
-        "moe"
-      ]
-    },
-    {
-      "name": "Lightricks/LTX-2.5",
-      "description": "No description available",
-      "task": "image-to-video",
-      "parameters": "Unknown",
-      "likes": "16,144",
-      "downloads": "3,390,345",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "tags": [
-        "diffusion-single-file",
-        "image-to-video",
-        "text-to-video",
-        "video-to-video",
-        "image-text-to-video"
-      ]
-    },
-    {
-      "name": "SteelmanLabs/Dexter-1-0.8B",
-      "description": "No description available",
-      "task": "robotics",
-      "parameters": "Unknown",
-      "likes": "638",
-      "downloads": "3,645",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "tags": [
-        "safetensors",
-        "computer use",
-        "browser use",
-        "gui agents",
-        "vla"
-      ]
-    },
-    {
-      "name": "LoyalAI/loyal-6gb",
-      "description": "No description available",
-      "task": "text-generation",
-      "parameters": "Unknown",
-      "likes": "428",
-      "downloads": "90,204",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "tags": [
-        "gguf",
-        "loyal",
-        "ternary",
-        "conversational",
-        "tool-use"
-      ]
-    },
-    {
-      "name": "Cloudflare/clef-2",
-      "description": "No description available",
-      "task": "image-text-to-text",
-      "parameters": "Unknown",
-      "likes": "521",
-      "downloads": "3,436",
-      "url": "https://huggingface.co/Cloudflare/clef-2",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen4_moe",
-        "image-text-to-text",
-        "clef"
-      ]
-    },
-    {
       "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "description": "No description available",
       "task": "Unknown",
       "parameters": "Unknown",
-      "likes": "343",
-      "downloads": "0",
+      "likes": "425",
+      "downloads": "1,840",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "tags": [
         "vLLM",
@@ -257,12 +145,124 @@
       ]
     },
     {
+      "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "description": "No description available",
+      "task": "image-to-image",
+      "parameters": "Unknown",
+      "likes": "1,276",
+      "downloads": "451,787",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "ideogram",
+        "image-to-image",
+        "image-editing"
+      ]
+    },
+    {
+      "name": "thinkingmachines/Inkling-2-Mini-Base",
+      "description": "No description available",
+      "task": "image-text-to-text",
+      "parameters": "Unknown",
+      "likes": "551",
+      "downloads": "10,130",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "inkling2_loop",
+        "image-text-to-text",
+        "moe"
+      ]
+    },
+    {
+      "name": "ideogram-ai/Ideogram-4.6-dev",
+      "description": "No description available",
+      "task": "image-to-image",
+      "parameters": "Unknown",
+      "likes": "1,368",
+      "downloads": "9,515",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "tags": [
+        "diffusers",
+        "safetensors",
+        "image-to-image",
+        "image-editing",
+        "text-to-image"
+      ]
+    },
+    {
+      "name": "LoyalAI/loyal-6gb",
+      "description": "No description available",
+      "task": "text-generation",
+      "parameters": "Unknown",
+      "likes": "446",
+      "downloads": "147,378",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "tags": [
+        "gguf",
+        "loyal",
+        "ternary",
+        "conversational",
+        "tool-use"
+      ]
+    },
+    {
+      "name": "Lightricks/LTX-2.5",
+      "description": "No description available",
+      "task": "image-to-video",
+      "parameters": "Unknown",
+      "likes": "16,172",
+      "downloads": "3,367,235",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "tags": [
+        "diffusion-single-file",
+        "image-to-video",
+        "text-to-video",
+        "video-to-video",
+        "image-text-to-video"
+      ]
+    },
+    {
+      "name": "Cloudflare/clef-2",
+      "description": "No description available",
+      "task": "image-text-to-text",
+      "parameters": "Unknown",
+      "likes": "527",
+      "downloads": "3,886",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text",
+        "clef"
+      ]
+    },
+    {
+      "name": "SteelmanLabs/Dexter-1-0.8B",
+      "description": "No description available",
+      "task": "robotics",
+      "parameters": "Unknown",
+      "likes": "645",
+      "downloads": "4,101",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "tags": [
+        "safetensors",
+        "computer use",
+        "browser use",
+        "gui agents",
+        "vla"
+      ]
+    },
+    {
       "name": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "403",
-      "downloads": "1,021,422",
+      "likes": "407",
+      "downloads": "1,274,213",
       "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "tags": [
         "gguf",
@@ -273,28 +273,12 @@
       ]
     },
     {
-      "name": "BILGEM-AI/Bilge-9B-base",
-      "description": "No description available",
-      "task": "text-generation",
-      "parameters": "Unknown",
-      "likes": "664",
-      "downloads": "7,510",
-      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3",
-        "text-generation",
-        "BİLGEM"
-      ]
-    },
-    {
       "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "572",
-      "downloads": "5,347",
+      "likes": "584",
+      "downloads": "6,131",
       "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
       "tags": [
         "transformers",
@@ -309,8 +293,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "443",
-      "downloads": "285,698",
+      "likes": "451",
+      "downloads": "378,110",
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "tags": [
         "gguf",
@@ -321,28 +305,12 @@
       ]
     },
     {
-      "name": "Nanbeige/Nanbeige4.3-3B",
-      "description": "No description available",
-      "task": "text-generation",
-      "parameters": "Unknown",
-      "likes": "1,700",
-      "downloads": "18,506",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "nanbeige",
-        "text-generation",
-        "llm"
-      ]
-    },
-    {
       "name": "fishaudio/realtime1-mini-thinker",
       "description": "No description available",
       "task": "audio-text-to-text",
       "parameters": "Unknown",
-      "likes": "331",
-      "downloads": "1,418",
+      "likes": "337",
+      "downloads": "1,647",
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "tags": [
         "safetensors",
@@ -353,19 +321,19 @@
       ]
     },
     {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "name": "apple/FLiTo",
       "description": "No description available",
-      "task": "image-text-to-text",
+      "task": "image-to-3d",
       "parameters": "Unknown",
-      "likes": "1,511",
-      "downloads": "7,815,924",
-      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "likes": "276",
+      "downloads": "0",
+      "url": "https://huggingface.co/apple/FLiTo",
       "tags": [
-        "gguf",
-        "llama-cpp",
-        "abliterated",
-        "uncensored",
-        "quantization"
+        "ml-flito",
+        "3d",
+        "gaussian-splatting",
+        "image-to-3d",
+        "mlx"
       ]
     },
     {
@@ -373,8 +341,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "492",
-      "downloads": "269,389",
+      "likes": "503",
+      "downloads": "357,581",
       "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "tags": [
         "gguf",
@@ -385,19 +353,51 @@
       ]
     },
     {
-      "name": "Sandflow/dust-research-v1-9b",
+      "name": "BILGEM-AI/Bilge-9B-base",
       "description": "No description available",
-      "task": "image-text-to-text",
+      "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "292",
-      "downloads": "1,089",
-      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "likes": "667",
+      "downloads": "8,122",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "tags": [
         "transformers",
         "safetensors",
-        "qwen3_5",
-        "image-text-to-text",
-        "image-to-3d"
+        "qwen3",
+        "text-generation",
+        "BİLGEM"
+      ]
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "description": "No description available",
+      "task": "image-text-to-text",
+      "parameters": "Unknown",
+      "likes": "1,529",
+      "downloads": "8,330,856",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "tags": [
+        "gguf",
+        "llama-cpp",
+        "abliterated",
+        "uncensored",
+        "quantization"
+      ]
+    },
+    {
+      "name": "Nanbeige/Nanbeige4.3-3B",
+      "description": "No description available",
+      "task": "text-generation",
+      "parameters": "Unknown",
+      "likes": "1,706",
+      "downloads": "19,732",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nanbeige",
+        "text-generation",
+        "llm"
       ]
     }
   ],
@@ -407,8 +407,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "21,631",
-      "downloads": "3,476,499",
+      "likes": "21,632",
+      "downloads": "3,506,486",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "tags": [
         "transformers",
@@ -423,8 +423,8 @@
       "description": "No description available",
       "task": "text-to-image",
       "parameters": "Unknown",
-      "likes": "16,297",
-      "downloads": "292,405",
+      "likes": "16,298",
+      "downloads": "291,203",
       "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
       "tags": [
         "diffusers",
@@ -439,8 +439,8 @@
       "description": "No description available",
       "task": "image-to-video",
       "parameters": "Unknown",
-      "likes": "16,144",
-      "downloads": "3,390,345",
+      "likes": "16,172",
+      "downloads": "3,367,235",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "tags": [
         "diffusion-single-file",
@@ -455,8 +455,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "13,729",
-      "downloads": "2,193,999",
+      "likes": "13,730",
+      "downloads": "2,199,070",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
       "tags": [
         "transformers",
@@ -471,8 +471,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "11,948",
-      "downloads": "357,283",
+      "likes": "11,913",
+      "downloads": "352,532",
       "url": "https://huggingface.co/moonshotai/Kimi-K3",
       "tags": [
         "transformers",
@@ -487,8 +487,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "10,457",
-      "downloads": "378,565",
+      "likes": "10,530",
+      "downloads": "403,520",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "tags": [
         "transformers",
@@ -503,8 +503,8 @@
       "description": "No description available",
       "task": "mask-generation",
       "parameters": "Unknown",
-      "likes": "8,964",
-      "downloads": "1,139,636",
+      "likes": "8,978",
+      "downloads": "1,108,724",
       "url": "https://huggingface.co/facebook/sam3",
       "tags": [
         "transformers",
@@ -520,7 +520,7 @@
       "task": "text-to-image",
       "parameters": "Unknown",
       "likes": "8,474",
-      "downloads": "4,773,257",
+      "downloads": "4,770,765",
       "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
       "tags": [
         "diffusers",
@@ -535,8 +535,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "8,439",
-      "downloads": "3,554,606",
+      "likes": "8,441",
+      "downloads": "3,553,697",
       "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
       "tags": [
         "transformers",
@@ -551,8 +551,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "7,578",
-      "downloads": "554,345",
+      "likes": "7,587",
+      "downloads": "554,133",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "tags": [
         "transformers",
@@ -567,8 +567,8 @@
       "description": "No description available",
       "task": "text-to-speech",
       "parameters": "Unknown",
-      "likes": "7,548",
-      "downloads": "13,890,847",
+      "likes": "7,550",
+      "downloads": "13,842,753",
       "url": "https://huggingface.co/hexgrad/Kokoro-82M",
       "tags": [
         "text-to-speech",
@@ -583,8 +583,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "7,529",
-      "downloads": "324,341",
+      "likes": "7,526",
+      "downloads": "295,126",
       "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
       "tags": [
         "transformers",
@@ -599,8 +599,8 @@
       "description": "No description available",
       "task": "image-text-to-video",
       "parameters": "Unknown",
-      "likes": "7,462",
-      "downloads": "6,585,265",
+      "likes": "7,444",
+      "downloads": "6,541,954",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
       "tags": [
         "minimax-h3",
@@ -615,8 +615,8 @@
       "description": "No description available",
       "task": "text-to-image",
       "parameters": "Unknown",
-      "likes": "7,144",
-      "downloads": "284,165",
+      "likes": "7,147",
+      "downloads": "283,648",
       "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
       "tags": [
         "diffusers",
@@ -632,7 +632,7 @@
       "task": "text-to-image",
       "parameters": "Unknown",
       "likes": "7,067",
-      "downloads": "283,436",
+      "downloads": "271,131",
       "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
       "tags": [
         "diffusers",
@@ -647,8 +647,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "6,763",
-      "downloads": "106,922",
+      "likes": "6,764",
+      "downloads": "106,382",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B",
       "tags": [
         "transformers",
@@ -663,8 +663,8 @@
       "description": "No description available",
       "task": "automatic-speech-recognition",
       "parameters": "Unknown",
-      "likes": "6,572",
-      "downloads": "3,175,771",
+      "likes": "6,574",
+      "downloads": "3,143,725",
       "url": "https://huggingface.co/openai/whisper-large-v3",
       "tags": [
         "transformers",
@@ -679,8 +679,8 @@
       "description": "No description available",
       "task": "Unknown",
       "parameters": "Unknown",
-      "likes": "6,242",
-      "downloads": "9,407,256",
+      "likes": "6,233",
+      "downloads": "9,234,485",
       "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
       "tags": [
         "gguf",
@@ -695,9 +695,25 @@
       "description": "No description available",
       "task": "automatic-speech-recognition",
       "parameters": "Unknown",
-      "likes": "6,180",
-      "downloads": "5,777,953",
+      "likes": "6,187",
+      "downloads": "5,758,217",
       "url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+      "tags": [
+        "pyannote-audio",
+        "pyannote",
+        "pyannote-audio-pipeline",
+        "audio",
+        "voice"
+      ]
+    },
+    {
+      "name": "pyannote/speaker-diarization-community-1",
+      "description": "No description available",
+      "task": "automatic-speech-recognition",
+      "parameters": "Unknown",
+      "likes": "6,079",
+      "downloads": "4,962,862",
+      "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
       "tags": [
         "pyannote-audio",
         "pyannote",
@@ -711,8 +727,8 @@
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "6,076",
-      "downloads": "478,738",
+      "likes": "6,078",
+      "downloads": "469,583",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "tags": [
         "transformers",
@@ -723,28 +739,12 @@
       ]
     },
     {
-      "name": "pyannote/speaker-diarization-community-1",
-      "description": "No description available",
-      "task": "automatic-speech-recognition",
-      "parameters": "Unknown",
-      "likes": "6,065",
-      "downloads": "4,984,307",
-      "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
-      "tags": [
-        "pyannote-audio",
-        "pyannote",
-        "pyannote-audio-pipeline",
-        "audio",
-        "voice"
-      ]
-    },
-    {
       "name": "sentence-transformers/all-MiniLM-L6-v2",
       "description": "No description available",
       "task": "sentence-similarity",
       "parameters": "Unknown",
-      "likes": "5,937",
-      "downloads": "146,274,392",
+      "likes": "5,940",
+      "downloads": "145,032,501",
       "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
       "tags": [
         "sentence-transformers",
@@ -759,8 +759,8 @@
       "description": "No description available",
       "task": "text-classification",
       "parameters": "Unknown",
-      "likes": "5,924",
-      "downloads": "20,022",
+      "likes": "5,926",
+      "downloads": "20,310",
       "url": "https://huggingface.co/convaiinnovations/laya",
       "tags": [
         "transformers",
@@ -775,8 +775,8 @@
       "description": "No description available",
       "task": "text-to-image",
       "parameters": "Unknown",
-      "likes": "5,717",
-      "downloads": "341,999",
+      "likes": "5,718",
+      "downloads": "339,904",
       "url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized",
       "tags": [
         "gguf",
@@ -791,8 +791,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "5,663",
-      "downloads": "165,823",
+      "likes": "5,664",
+      "downloads": "161,683",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
       "tags": [
         "transformers",
@@ -809,8 +809,8 @@
       "description": "No description available",
       "task": "sentence-similarity",
       "parameters": "Unknown",
-      "likes": "5,937",
-      "downloads": "146,274,392",
+      "likes": "5,940",
+      "downloads": "145,032,501",
       "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
       "tags": [
         "sentence-transformers",
@@ -825,8 +825,8 @@
       "description": "No description available",
       "task": "time-series-forecasting",
       "parameters": "Unknown",
-      "likes": "57",
-      "downloads": "128,766,339",
+      "likes": "58",
+      "downloads": "131,305,100",
       "url": "https://huggingface.co/autogluon/chronos-2",
       "tags": [
         "chronos-forecasting",
@@ -842,7 +842,7 @@
       "task": "automatic-speech-recognition",
       "parameters": "Unknown",
       "likes": "230",
-      "downloads": "103,396,883",
+      "downloads": "103,205,316",
       "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
       "tags": [
         "whisperkit",
@@ -857,8 +857,8 @@
       "description": "No description available",
       "task": "text-ranking",
       "parameters": "Unknown",
-      "likes": "335",
-      "downloads": "49,039,520",
+      "likes": "336",
+      "downloads": "48,638,872",
       "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
       "tags": [
         "sentence-transformers",
@@ -873,8 +873,8 @@
       "description": "No description available",
       "task": "feature-extraction",
       "parameters": "Unknown",
-      "likes": "591",
-      "downloads": "38,600,239",
+      "likes": "592",
+      "downloads": "38,228,396",
       "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
       "tags": [
         "sentence-transformers",
@@ -885,28 +885,12 @@
       ]
     },
     {
-      "name": "Comfy-Org/MiniMax-H3",
-      "description": "No description available",
-      "task": "Unknown",
-      "parameters": "Unknown",
-      "likes": "2,856",
-      "downloads": "35,019,781",
-      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
-      "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "base_model:MiniMaxAI/MiniMax-H3",
-        "base_model:finetune:MiniMaxAI/MiniMax-H3",
-        "license:other"
-      ]
-    },
-    {
       "name": "unsloth/Qwen4-35B-A3B-GGUF",
       "description": "No description available",
       "task": "image-text-to-text",
       "parameters": "Unknown",
-      "likes": "4,285",
-      "downloads": "34,959,868",
+      "likes": "4,301",
+      "downloads": "36,286,946",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "tags": [
         "gguf",
@@ -917,12 +901,28 @@
       ]
     },
     {
+      "name": "Comfy-Org/MiniMax-H3",
+      "description": "No description available",
+      "task": "Unknown",
+      "parameters": "Unknown",
+      "likes": "2,859",
+      "downloads": "35,330,393",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
+      "tags": [
+        "diffusion-single-file",
+        "comfyui",
+        "base_model:MiniMaxAI/MiniMax-H3",
+        "base_model:finetune:MiniMaxAI/MiniMax-H3",
+        "license:other"
+      ]
+    },
+    {
       "name": "BAAI/bge-m3",
       "description": "No description available",
       "task": "sentence-similarity",
       "parameters": "Unknown",
-      "likes": "3,700",
-      "downloads": "33,720,640",
+      "likes": "3,701",
+      "downloads": "32,931,338",
       "url": "https://huggingface.co/BAAI/bge-m3",
       "tags": [
         "sentence-transformers",
@@ -937,8 +937,8 @@
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
-      "likes": "3,816",
-      "downloads": "30,450,749",
+      "likes": "3,817",
+      "downloads": "29,981,623",
       "url": "https://huggingface.co/openai-community/gpt2",
       "tags": [
         "transformers",
@@ -953,8 +953,8 @@
       "description": "No description available",
       "task": "fill-mask",
       "parameters": "Unknown",
-      "likes": "2,851",
-      "downloads": "27,509,610",
+      "likes": "2,852",
+      "downloads": "27,357,999",
       "url": "https://huggingface.co/google-bert/bert-base-uncased",
       "tags": [
         "transformers",
@@ -970,7 +970,7 @@
       "task": "sentence-similarity",
       "parameters": "Unknown",
       "likes": "1,408",
-      "downloads": "23,499,790",
+      "downloads": "23,396,841",
       "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
       "tags": [
         "sentence-transformers",
@@ -985,8 +985,8 @@
       "description": "No description available",
       "task": "feature-extraction",
       "parameters": "Unknown",
-      "likes": "704",
-      "downloads": "17,783,637",
+      "likes": "705",
+      "downloads": "17,816,104",
       "url": "https://huggingface.co/BAAI/bge-large-en-v1.5",
       "tags": [
         "sentence-transformers",
@@ -997,19 +997,19 @@
       ]
     },
     {
-      "name": "sentence-transformers/all-mpnet-base-v2",
+      "name": "Comfy-Org/Wan-2.2",
       "description": "No description available",
-      "task": "sentence-similarity",
+      "task": "image-to-video",
       "parameters": "Unknown",
-      "likes": "1,333",
-      "downloads": "16,807,475",
-      "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "likes": "1,106",
+      "downloads": "16,694,748",
+      "url": "https://huggingface.co/Comfy-Org/Wan-2.2",
       "tags": [
-        "sentence-transformers",
-        "pytorch",
-        "onnx",
-        "safetensors",
-        "openvino"
+        "diffusion-single-file",
+        "comfyui",
+        "image-to-video",
+        "base_model:Wan-AI/Wan2.2-Animate-14B",
+        "base_model:finetune:Wan-AI/Wan2.2-Animate-14B"
       ]
     },
     {
@@ -1018,7 +1018,7 @@
       "task": "text-generation",
       "parameters": "Unknown",
       "likes": "1,099",
-      "downloads": "16,670,150",
+      "downloads": "16,637,822",
       "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
       "tags": [
         "transformers",
@@ -1034,7 +1034,7 @@
       "task": "automatic-speech-recognition",
       "parameters": "Unknown",
       "likes": "70",
-      "downloads": "16,486,855",
+      "downloads": "16,491,209",
       "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
       "tags": [
         "transformers",
@@ -1045,19 +1045,19 @@
       ]
     },
     {
-      "name": "Comfy-Org/Wan-2.2",
+      "name": "sentence-transformers/all-mpnet-base-v2",
       "description": "No description available",
-      "task": "image-to-video",
+      "task": "sentence-similarity",
       "parameters": "Unknown",
-      "likes": "1,106",
-      "downloads": "16,156,297",
-      "url": "https://huggingface.co/Comfy-Org/Wan-2.2",
+      "likes": "1,333",
+      "downloads": "16,488,644",
+      "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
       "tags": [
-        "diffusion-single-file",
-        "comfyui",
-        "image-to-video",
-        "base_model:Wan-AI/Wan2.2-Animate-14B",
-        "base_model:finetune:Wan-AI/Wan2.2-Animate-14B"
+        "sentence-transformers",
+        "pytorch",
+        "onnx",
+        "safetensors",
+        "openvino"
       ]
     },
     {
@@ -1066,7 +1066,7 @@
       "task": "Unknown",
       "parameters": "Unknown",
       "likes": "1,096",
-      "downloads": "16,116,431",
+      "downloads": "16,400,284",
       "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo",
       "tags": [
         "diffusion-single-file",
@@ -1082,7 +1082,7 @@
       "task": "translation",
       "parameters": "Unknown",
       "likes": "634",
-      "downloads": "15,693,249",
+      "downloads": "15,491,087",
       "url": "https://huggingface.co/google-t5/t5-small",
       "tags": [
         "transformers",
@@ -1098,7 +1098,7 @@
       "task": "zero-shot-image-classification",
       "parameters": "Unknown",
       "likes": "1,062",
-      "downloads": "15,562,722",
+      "downloads": "15,437,195",
       "url": "https://huggingface.co/openai/clip-vit-base-patch32",
       "tags": [
         "transformers",
@@ -1114,7 +1114,7 @@
       "task": "sentence-similarity",
       "parameters": "Unknown",
       "likes": "393",
-      "downloads": "14,871,060",
+      "downloads": "15,433,168",
       "url": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base",
       "tags": [
         "sentence-transformers",
@@ -1125,12 +1125,28 @@
       ]
     },
     {
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "No description available",
+      "task": "image-text-to-text",
+      "parameters": "Unknown",
+      "likes": "4,265",
+      "downloads": "14,535,156",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "tags": [
+        "gguf",
+        "safetensors",
+        "llama.cpp",
+        "qwen4",
+        "uncensored"
+      ]
+    },
+    {
       "name": "deepseek-ai/DeepSeek-V3.2",
       "description": "No description available",
       "task": "text-generation",
       "parameters": "Unknown",
       "likes": "1,545",
-      "downloads": "14,638,568",
+      "downloads": "14,435,913",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
       "tags": [
         "transformers",
@@ -1145,8 +1161,8 @@
       "description": "No description available",
       "task": "text-to-speech",
       "parameters": "Unknown",
-      "likes": "7,548",
-      "downloads": "13,890,847",
+      "likes": "7,550",
+      "downloads": "13,842,753",
       "url": "https://huggingface.co/hexgrad/Kokoro-82M",
       "tags": [
         "text-to-speech",
@@ -1157,28 +1173,12 @@
       ]
     },
     {
-      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "description": "No description available",
-      "task": "image-text-to-text",
-      "parameters": "Unknown",
-      "likes": "4,225",
-      "downloads": "13,846,172",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "tags": [
-        "gguf",
-        "safetensors",
-        "llama.cpp",
-        "qwen4",
-        "uncensored"
-      ]
-    },
-    {
       "name": "ai-coustics/quail-voice-focus",
       "description": "No description available",
       "task": "audio-to-audio",
       "parameters": "Unknown",
       "likes": "36",
-      "downloads": "13,754,744",
+      "downloads": "13,470,413",
       "url": "https://huggingface.co/ai-coustics/quail-voice-focus",
       "tags": [
         "aic-sdk",
@@ -1189,22 +1189,22 @@
       ]
     },
     {
-      "name": "microsoft/Florence-2-base",
+      "name": "BAAI/bge-reranker-v2-m3",
       "description": "No description available",
-      "task": "image-text-to-text",
+      "task": "text-classification",
       "parameters": "Unknown",
-      "likes": "430",
-      "downloads": "12,949,176",
-      "url": "https://huggingface.co/microsoft/Florence-2-base",
+      "likes": "1,261",
+      "downloads": "12,757,731",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
       "tags": [
-        "transformers",
-        "pytorch",
+        "sentence-transformers",
         "safetensors",
-        "florence2",
-        "image-text-to-text"
+        "xlm-roberta",
+        "text-classification",
+        "transformers"
       ]
     }
   ],
-  "lastUpdated": "2026-12-18T03:28:03.824546",
+  "lastUpdated": "2026-12-18T11:30:08.667129",
   "totalModels": 75
 }
