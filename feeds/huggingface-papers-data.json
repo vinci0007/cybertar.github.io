@@ -1,571 +1,55 @@
 {
   "daily": [
     {
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "authors": "Unknown",
-      "abstract": "Submitted by lastdefiance20 102  worv-ai 1 2",
-      "url": "https://huggingface.co/papers/2612.47164"
+      "abstract": "Submitted by RAGLAB 8  Nanjing University 16 1",
+      "url": "https://huggingface.co/papers/2612.44359"
     },
     {
-      "title": "Omni Agents' Last Exam",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
       "authors": "Unknown",
-      "abstract": "Submitted by wang-jiahao 81  NJU-LINK Lab 3 1",
-      "url": "https://huggingface.co/papers/2612.48994"
+      "abstract": "Submitted by Zanwei 4  · 9 authors 10 1",
+      "url": "https://huggingface.co/papers/2612.49296"
     },
     {
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
       "authors": "Unknown",
-      "abstract": "Submitted by merrick-lei 72  Tencent 11 2",
-      "url": "https://huggingface.co/papers/2612.45391"
+      "abstract": "Submitted by Liu-Hy 1  · 7 authors 2 1",
+      "url": "https://huggingface.co/papers/2612.43762"
     },
     {
-      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
       "authors": "Unknown",
-      "abstract": "Submitted by xinyuanzhu 61  · 1 authors 1",
-      "url": "https://huggingface.co/papers/2612.47620"
-    },
-    {
-      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-      "authors": "Unknown",
-      "abstract": "Submitted by Gnonymous 44  Accio 2 1",
-      "url": "https://huggingface.co/papers/2612.48821"
-    },
-    {
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-      "authors": "Unknown",
-      "abstract": "Submitted by zhixiangwei 37  Tencent 3",
-      "url": "https://huggingface.co/papers/2612.48633"
-    },
-    {
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "authors": "Unknown",
-      "abstract": "Submitted by yawenluo 37  Adobe Research 18 2",
-      "url": "https://huggingface.co/papers/2612.47191"
-    },
-    {
-      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-      "authors": "Unknown",
-      "abstract": "Submitted by YunxinLi 26  SLAI-AITP 4 1",
-      "url": "https://huggingface.co/papers/2612.46430"
-    },
-    {
-      "title": "R-DiT: Recursive Diffusion Transformers",
-      "authors": "Unknown",
-      "abstract": "Submitted by cossmoss 19  KAIST AI 1 1",
-      "url": "https://huggingface.co/papers/2612.48479"
-    },
-    {
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "authors": "Unknown",
-      "abstract": "Submitted by yinhan 19  · 6 authors 6 2",
-      "url": "https://huggingface.co/papers/2612.47616"
-    },
-    {
-      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-      "authors": "Unknown",
-      "abstract": "Submitted by yhx12 16  · 10 authors 1 1",
-      "url": "https://huggingface.co/papers/2612.45939"
-    },
-    {
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "authors": "Unknown",
-      "abstract": "Submitted by HongchengGao 13  HexaFuture 1",
-      "url": "https://huggingface.co/papers/2612.48731"
-    },
-    {
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "authors": "Unknown",
-      "abstract": "Submitted by JarrentWu 13  ARC Lab, Tencent 6 1",
-      "url": "https://huggingface.co/papers/2612.47186"
-    },
-    {
-      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
-      "authors": "Unknown",
-      "abstract": "Submitted by Lp256 10  Riemann Dynamics 1",
-      "url": "https://huggingface.co/papers/2612.48085"
-    },
-    {
-      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
-      "authors": "Unknown",
-      "abstract": "Submitted by yychai 9  · 11 authors 2",
-      "url": "https://huggingface.co/papers/2612.46912"
-    },
-    {
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "authors": "Unknown",
-      "abstract": "Submitted by xjcvcvxj 9  Xi'an Jiaotong University 1",
-      "url": "https://huggingface.co/papers/2612.44628"
-    },
-    {
-      "title": "OCR Without Neural Nets",
-      "authors": "Unknown",
-      "abstract": "Submitted by Yesianrohn 8  Fudan University 4 1",
-      "url": "https://huggingface.co/papers/2612.47867"
-    },
-    {
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "authors": "Unknown",
-      "abstract": "Submitted by shantanuacharya 8  NVIDIA 2",
-      "url": "https://huggingface.co/papers/2612.47240"
-    },
-    {
-      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
-      "authors": "Unknown",
-      "abstract": "Submitted by onevfall 7  · 12 authors 4 1",
-      "url": "https://huggingface.co/papers/2612.48799"
-    },
-    {
-      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-      "authors": "Unknown",
-      "abstract": "Submitted by NoeFlandre 6  Institut National de Recherche en Informatique et en Automatique 0 1",
-      "url": "https://huggingface.co/papers/2612.48898"
-    },
-    {
-      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
-      "authors": "Unknown",
-      "abstract": "Submitted by kishanpb 6  Tencent Hunyuan 1",
-      "url": "https://huggingface.co/papers/2612.48151"
-    },
-    {
-      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-      "authors": "Unknown",
-      "abstract": "Submitted by cjy2210 6  Xiaomi Research 1",
-      "url": "https://huggingface.co/papers/2612.28931"
-    },
-    {
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "authors": "Unknown",
-      "abstract": "Submitted by Sunboy0617 6  · 8 authors 17 1",
-      "url": "https://huggingface.co/papers/2612.47118"
-    },
-    {
-      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-      "authors": "Unknown",
-      "abstract": "Submitted by nn-wang 5  · 10 authors 19 1",
-      "url": "https://huggingface.co/papers/2612.46057"
-    },
-    {
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "authors": "Unknown",
-      "abstract": "Submitted by ChocoWu 4  University of Oxford 735 1",
-      "url": "https://huggingface.co/papers/2612.41457"
-    },
-    {
-      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
-      "authors": "Unknown",
-      "abstract": "Submitted by rentianfei122 4  · 20 authors 2 1",
-      "url": "https://huggingface.co/papers/2612.43824"
-    },
-    {
-      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
-      "authors": "Unknown",
-      "abstract": "Submitted by marcozzxx810 3  Peking University 5 2",
-      "url": "https://huggingface.co/papers/2612.47800"
-    },
-    {
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "authors": "Unknown",
-      "abstract": "Submitted by kanguyen-vn 3  PLAN Lab @University of Illinois Urbana-Champaign 1",
-      "url": "https://huggingface.co/papers/2612.31360"
-    },
-    {
-      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "authors": "Unknown",
-      "abstract": "Submitted by Great-Luso 2  · 8 authors 2",
-      "url": "https://huggingface.co/papers/2611.02440"
-    },
-    {
-      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-      "authors": "Unknown",
-      "abstract": "Submitted by DIYIN 2  Tencent 1",
-      "url": "https://huggingface.co/papers/2612.39124"
-    },
-    {
-      "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
-      "authors": "Unknown",
-      "abstract": "Submitted by kyoyachuan 2  National Yang Ming Chiao Tung University 3 2",
-      "url": "https://huggingface.co/papers/2612.44220"
-    },
-    {
-      "title": "Image Generation Is Not Pixel Reconstruction",
-      "authors": "Unknown",
-      "abstract": "Submitted by kamwoh 1  · 3 authors 1",
-      "url": "https://huggingface.co/papers/2612.49053"
-    },
-    {
-      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-      "authors": "Unknown",
-      "abstract": "Submitted by CowAndSheep 1  RoboVIF 8 1",
-      "url": "https://huggingface.co/papers/2612.35352"
-    },
-    {
-      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "authors": "Unknown",
-      "abstract": "Submitted by DIYIN 1  Tencent 1",
-      "url": "https://huggingface.co/papers/2612.47699"
-    },
-    {
-      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
-      "authors": "Unknown",
-      "abstract": "Submitted by wrchen530 1  Meta 1",
-      "url": "https://huggingface.co/papers/2612.44926"
-    },
-    {
-      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
-      "authors": "Unknown",
-      "abstract": "Submitted by chenkangjie1123 1  · 12 authors 7 1",
-      "url": "https://huggingface.co/papers/2612.46283"
-    },
-    {
-      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
-      "authors": "Unknown",
-      "abstract": "Submitted by Seongyun 1  Amazon 1",
-      "url": "https://huggingface.co/papers/2612.47551"
-    },
-    {
-      "title": "Weight-Space Programming as Compilation",
-      "authors": "Unknown",
-      "abstract": "Submitted by ahmedehabb -  Technical University of Munich 15 1",
-      "url": "https://huggingface.co/papers/2612.46094"
-    },
-    {
-      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-      "authors": "Unknown",
-      "abstract": "Submitted by zxl1127 -  · 10 authors 11 1",
-      "url": "https://huggingface.co/papers/2612.47762"
-    },
-    {
-      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-      "authors": "Unknown",
-      "abstract": "Submitted by summerjinwoo -  · 4 authors 1 1",
-      "url": "https://huggingface.co/papers/2612.47778"
-    },
-    {
-      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
-      "authors": "Unknown",
-      "abstract": "Submitted by kyrozepto -  · 1 authors 0 1",
-      "url": "https://huggingface.co/papers/2612.45616"
-    },
-    {
-      "title": "Paidex: Dense Interaction Caption is All You Need",
-      "authors": "Unknown",
-      "abstract": "Submitted by Primotion -  Primotion 131 2",
-      "url": "https://huggingface.co/papers/2612.44304"
-    },
-    {
-      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
-      "authors": "Unknown",
-      "abstract": "Submitted by alex-weers -  Technical University of Munich 0 1",
-      "url": "https://huggingface.co/papers/2612.36549"
-    },
-    {
-      "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
-      "authors": "Unknown",
-      "abstract": "Submitted by muwing -  Miyang Technology (Shanghai) Co., Ltd. 0 1",
-      "url": "https://huggingface.co/papers/2612.46857"
+      "abstract": "Submitted by yanlinli 1  National University of Singapore 1 1",
+      "url": "https://huggingface.co/papers/2612.48314"
     }
   ],
   "weekly": [],
   "monthly": [
     {
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "authors": "Unknown",
-      "abstract": "Submitted by Alex11556666 341  OpenGWM 86 2",
-      "url": "https://huggingface.co/papers/2612.45408"
+      "abstract": "Submitted by RAGLAB 8  Nanjing University 16 1",
+      "url": "https://huggingface.co/papers/2612.44359"
     },
     {
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
       "authors": "Unknown",
-      "abstract": "Submitted by Sydelora 304  DeepCybo 1.31k 2",
-      "url": "https://huggingface.co/papers/2612.22573"
+      "abstract": "Submitted by Zanwei 4  · 9 authors 10 1",
+      "url": "https://huggingface.co/papers/2612.49296"
     },
     {
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
       "authors": "Unknown",
-      "abstract": "Submitted by korallll 263  BitmanagerAI Speech Lab 13 4",
-      "url": "https://huggingface.co/papers/2612.23279"
+      "abstract": "Submitted by Liu-Hy 1  · 7 authors 2 1",
+      "url": "https://huggingface.co/papers/2612.43762"
     },
     {
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
       "authors": "Unknown",
-      "abstract": "Submitted by xyh110sym 259  3dgameagentbench 90 8",
-      "url": "https://huggingface.co/papers/2612.41291"
-    },
-    {
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "authors": "Unknown",
-      "abstract": "Submitted by AgPerry 245  Natural and Artificial Intelligence Lab 1.26k 12",
-      "url": "https://huggingface.co/papers/2612.39766"
-    },
-    {
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "authors": "Unknown",
-      "abstract": "Submitted by ranhaoli 230  MemoraX AI 17",
-      "url": "https://huggingface.co/papers/2612.37536"
-    },
-    {
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "authors": "Unknown",
-      "abstract": "Submitted by hxtvic 214  Microsoft Research 19",
-      "url": "https://huggingface.co/papers/2612.34628"
-    },
-    {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "authors": "Unknown",
-      "abstract": "Submitted by AgPerry 204  Natural and Artificial Intelligence Lab 118 12",
-      "url": "https://huggingface.co/papers/2612.41450"
-    },
-    {
-      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-      "authors": "Unknown",
-      "abstract": "Submitted by jt-zhang 186  Tsinghua University 2.66k 3",
-      "url": "https://huggingface.co/papers/2612.05429"
-    },
-    {
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "authors": "Unknown",
-      "abstract": "Submitted by CYX1998 160  OpenRSI-Physics 17 2",
-      "url": "https://huggingface.co/papers/2612.18501"
-    },
-    {
-      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-      "authors": "Unknown",
-      "abstract": "Submitted by USTCKevinF 152  ZGCAGI 119 4",
-      "url": "https://huggingface.co/papers/2612.03907"
-    },
-    {
-      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-      "authors": "Unknown",
-      "abstract": "Submitted by enchenyy 148  Tsinghua University 186 4",
-      "url": "https://huggingface.co/papers/2612.18102"
-    },
-    {
-      "title": "Coding2Anything: Code as an Interface for Generation",
-      "authors": "Unknown",
-      "abstract": "Submitted by scuuy666 147  OpenDCAI 76 3",
-      "url": "https://huggingface.co/papers/2612.11844"
-    },
-    {
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-      "authors": "Unknown",
-      "abstract": "Submitted by geonyoung-park 136  NAVER AI Lab 169 4",
-      "url": "https://huggingface.co/papers/2612.05086"
-    },
-    {
-      "title": "Demystifying Thinking With Images",
-      "authors": "Unknown",
-      "abstract": "Submitted by Icey444 134  · 7 authors 3 6",
-      "url": "https://huggingface.co/papers/2612.12272"
-    },
-    {
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "authors": "Unknown",
-      "abstract": "Submitted by asdfo123 132  The Chinese University of Hong Kong 207 6",
-      "url": "https://huggingface.co/papers/2612.02428"
-    },
-    {
-      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-      "authors": "Unknown",
-      "abstract": "Submitted by enrue1893 128  NAVER AI Lab 66 6",
-      "url": "https://huggingface.co/papers/2612.11222"
-    },
-    {
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "authors": "Unknown",
-      "abstract": "Submitted by Yif29 127  Microsoft Research 15.5k 10",
-      "url": "https://huggingface.co/papers/2612.02442"
-    },
-    {
-      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-      "authors": "Unknown",
-      "abstract": "Submitted by shenqiorient 124  Shanghai AI Laboratory 3",
-      "url": "https://huggingface.co/papers/2611.41434"
-    },
-    {
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "authors": "Unknown",
-      "abstract": "Submitted by Ocean1497 120  inclusionAI 7",
-      "url": "https://huggingface.co/papers/2612.16318"
-    },
-    {
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "authors": "Unknown",
-      "abstract": "Submitted by dllllb 118  · 3 authors 4 5",
-      "url": "https://huggingface.co/papers/2612.33656"
-    },
-    {
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "authors": "Unknown",
-      "abstract": "Submitted by cai-qi 118  HiDream.ai 260 2",
-      "url": "https://huggingface.co/papers/2612.22396"
-    },
-    {
-      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-      "authors": "Unknown",
-      "abstract": "Submitted by doem1997 117  Shanghai AI Laboratory 528 4",
-      "url": "https://huggingface.co/papers/2611.34821"
-    },
-    {
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "authors": "Unknown",
-      "abstract": "Submitted by LinXiii 112  · 13 authors 59 3",
-      "url": "https://huggingface.co/papers/2612.11568"
-    },
-    {
-      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-      "authors": "Unknown",
-      "abstract": "Submitted by max-zhenyu-zhang 112  ernie-research 56 5",
-      "url": "https://huggingface.co/papers/2612.03216"
-    },
-    {
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "authors": "Unknown",
-      "abstract": "Submitted by Luka-Wang 111  YiMu 112 2",
-      "url": "https://huggingface.co/papers/2612.45409"
-    },
-    {
-      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-      "authors": "Unknown",
-      "abstract": "Submitted by Tyrannosaurus 111  Physion Labs Corporation 2",
-      "url": "https://huggingface.co/papers/2612.20313"
-    },
-    {
-      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "authors": "Unknown",
-      "abstract": "Submitted by DDAI-D 111  OpenDataLab 41 12",
-      "url": "https://huggingface.co/papers/2611.41659"
-    },
-    {
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "authors": "Unknown",
-      "abstract": "Submitted by jwhe 105  Halley-Lab 279 4",
-      "url": "https://huggingface.co/papers/2612.17181"
-    },
-    {
-      "title": "Agentic Geometric Perception",
-      "authors": "Unknown",
-      "abstract": "Submitted by cmhungsteve 105  NVIDIA 3",
-      "url": "https://huggingface.co/papers/2612.06322"
-    },
-    {
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "authors": "Unknown",
-      "abstract": "Submitted by RuiyangSi 104  DAGroup-PKU 3",
-      "url": "https://huggingface.co/papers/2612.17172"
-    },
-    {
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "authors": "Unknown",
-      "abstract": "Submitted by seashell11 103  alibaba 95 2",
-      "url": "https://huggingface.co/papers/2612.36899"
-    },
-    {
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "authors": "Unknown",
-      "abstract": "Submitted by lastdefiance20 102  worv-ai 1 2",
-      "url": "https://huggingface.co/papers/2612.47164"
-    },
-    {
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "authors": "Unknown",
-      "abstract": "Submitted by Yanran21 102  Qwen 3.97k 6",
-      "url": "https://huggingface.co/papers/2612.15631"
-    },
-    {
-      "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
-      "authors": "Unknown",
-      "abstract": "Submitted by KID-22 102  inclusionAI 38 4",
-      "url": "https://huggingface.co/papers/2611.38132"
-    },
-    {
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "authors": "Unknown",
-      "abstract": "Submitted by Catalan258 101  H-EmbodVis 154 3",
-      "url": "https://huggingface.co/papers/2612.41456"
-    },
-    {
-      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-      "authors": "Unknown",
-      "abstract": "Submitted by Malacca 100  GenuX 6 2",
-      "url": "https://huggingface.co/papers/2612.14777"
-    },
-    {
-      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-      "authors": "Unknown",
-      "abstract": "Submitted by IntJudge 99  National University of Singapore 160 2",
-      "url": "https://huggingface.co/papers/2611.38800"
-    },
-    {
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-      "authors": "Unknown",
-      "abstract": "Submitted by feishen29 98  National University of Singapore 25 2",
-      "url": "https://huggingface.co/papers/2612.17246"
-    },
-    {
-      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-      "authors": "Unknown",
-      "abstract": "Submitted by Drexubery 97  · 10 authors 162 2",
-      "url": "https://huggingface.co/papers/2612.11702"
-    },
-    {
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "authors": "Unknown",
-      "abstract": "Submitted by BradyFU 96  Nanjing University 1.84k 6",
-      "url": "https://huggingface.co/papers/2612.35593"
-    },
-    {
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "authors": "Unknown",
-      "abstract": "Submitted by CheeryLJH 94  NJU-LINK Lab 18 5",
-      "url": "https://huggingface.co/papers/2611.36464"
-    },
-    {
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "authors": "Unknown",
-      "abstract": "Submitted by Kerwin0001 93  Tsinghua University 98 2",
-      "url": "https://huggingface.co/papers/2612.37079"
-    },
-    {
-      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-      "authors": "Unknown",
-      "abstract": "Submitted by richardxp888 93  University of North Carolina at Chapel Hill 293 3",
-      "url": "https://huggingface.co/papers/2612.12838"
-    },
-    {
-      "title": "When Agents Can Rewrite Model Weights",
-      "authors": "Unknown",
-      "abstract": "Submitted by tianchez 90  · 4 authors 6 4",
-      "url": "https://huggingface.co/papers/2612.44245"
-    },
-    {
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "authors": "Unknown",
-      "abstract": "Submitted by TeslaYang123 89  Chinese Academic of Science Institute of Automation 198 3",
-      "url": "https://huggingface.co/papers/2612.31363"
-    },
-    {
-      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-      "authors": "Unknown",
-      "abstract": "Submitted by espen123 89  AMAP-ML 88 2",
-      "url": "https://huggingface.co/papers/2612.09310"
-    },
-    {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "authors": "Unknown",
-      "abstract": "Submitted by mayingpeng 88  SecondAct 19 6",
-      "url": "https://huggingface.co/papers/2612.04464"
-    },
-    {
-      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-      "authors": "Unknown",
-      "abstract": "Submitted by ooff123 85  · 5 authors 2",
-      "url": "https://huggingface.co/papers/2612.32186"
-    },
-    {
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "authors": "Unknown",
-      "abstract": "Submitted by Sunboy0617 83  MirroS 640 3",
-      "url": "https://huggingface.co/papers/2612.04362"
+      "abstract": "Submitted by yanlinli 1  National University of Singapore 1 1",
+      "url": "https://huggingface.co/papers/2612.48314"
     }
   ],
   "trending": [
@@ -606,10 +90,22 @@
       "url": "https://huggingface.co/papers/2612.02442"
     },
     {
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
       "authors": "Unknown",
-      "abstract": "Submitted by Luka-Wang  A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions. YiMu · Published on Dec 28, ",
-      "url": "https://huggingface.co/papers/2612.45409"
+      "abstract": "Submitted by Gnonymous  Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct actio",
+      "url": "https://huggingface.co/papers/2612.48821"
+    },
+    {
+      "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
+      "authors": "Unknown",
+      "abstract": "Submitted by Yirany  MiniCPM-o 4.5 enables real-time full-duplex multimodal interaction through Omni-Flow, a unified streaming framework that aligns inputs and outputs temporally for simultaneous perception and response. OpenBMB · Published",
+      "url": "https://huggingface.co/papers/2604.27393"
+    },
+    {
+      "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and\n  Training Recipe",
+      "authors": "Unknown",
+      "abstract": "Submitted by taesiri  MiniCPM-V 4.5, a 8B parameter multimodal large language model, achieves high performance and efficiency through a unified 3D-Resampler architecture, a unified learning paradigm, and a hybrid reinforcement learning stra",
+      "url": "https://huggingface.co/papers/2509.18154"
     },
     {
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
@@ -618,10 +114,10 @@
       "url": "https://huggingface.co/papers/2412.20138"
     },
     {
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
       "authors": "Unknown",
-      "abstract": "Submitted by Alex11556666  Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap bet",
-      "url": "https://huggingface.co/papers/2612.45408"
+      "abstract": "Submitted by Luka-Wang  A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions. YiMu · Published on Dec 28, ",
+      "url": "https://huggingface.co/papers/2612.45409"
     },
     {
       "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
@@ -630,10 +126,10 @@
       "url": "https://huggingface.co/papers/2612.35593"
     },
     {
-      "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and\n  Training Recipe",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
       "authors": "Unknown",
-      "abstract": "Submitted by taesiri  MiniCPM-V 4.5, a 8B parameter multimodal large language model, achieves high performance and efficiency through a unified 3D-Resampler architecture, a unified learning paradigm, and a hybrid reinforcement learning stra",
-      "url": "https://huggingface.co/papers/2509.18154"
+      "abstract": "Submitted by Alex11556666  Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap bet",
+      "url": "https://huggingface.co/papers/2612.45408"
     },
     {
       "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
@@ -648,10 +144,10 @@
       "url": "https://huggingface.co/papers/2309.06180"
     },
     {
-      "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
+      "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
       "authors": "Unknown",
-      "abstract": "Submitted by Yirany  MiniCPM-o 4.5 enables real-time full-duplex multimodal interaction through Omni-Flow, a unified streaming framework that aligns inputs and outputs temporally for simultaneous perception and response. OpenBMB · Published",
-      "url": "https://huggingface.co/papers/2604.27393"
+      "abstract": "Submitted by bupalinyu  Edge0 enables efficient mixture-of-experts inference on consumer hardware by predicting expert routing ahead of time and using recovery adapters to maintain quality with minimal active memory. Edge0 · Published on Se",
+      "url": "https://huggingface.co/papers/2609.18063"
     },
     {
       "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist\n  Agents",
@@ -666,28 +162,16 @@
       "url": "https://huggingface.co/papers/2611.26603"
     },
     {
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "authors": "Unknown",
-      "abstract": "Submitted by Catalan258  Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and ",
-      "url": "https://huggingface.co/papers/2612.41456"
-    },
-    {
       "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
       "authors": "Unknown",
       "abstract": "Submitted by ortal1602  DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supe",
       "url": "https://huggingface.co/papers/2612.27220"
     },
     {
-      "title": "The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "authors": "Unknown",
-      "abstract": "Submitted by bupalinyu  Edge0 enables efficient mixture-of-experts inference on consumer hardware by predicting expert routing ahead of time and using recovery adapters to maintain quality with minimal active memory. Edge0 · Published on Se",
-      "url": "https://huggingface.co/papers/2609.18063"
-    },
-    {
-      "title": "Native and Compact Structured Latents for 3D Generation",
-      "authors": "Unknown",
-      "abstract": "A new sparse voxel representation called O-Voxel enables high-quality 3D generative modeling with efficient inference and robust topology handling. Microsoft · Published on Dec 16, 2025 Upvote 11 GitHub 14.3k arXiv Page  A new sparse voxel ",
-      "url": "https://huggingface.co/papers/2512.14692"
+      "abstract": "Submitted by Catalan258  Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and ",
+      "url": "https://huggingface.co/papers/2612.41456"
     },
     {
       "title": "MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos",
@@ -702,10 +186,52 @@
       "url": "https://huggingface.co/papers/2605.03042"
     },
     {
+      "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "authors": "Unknown",
+      "abstract": "Submitted by henryht11111  Graphical user interface (GUI) agents operating on real mobile devices require accurate visual grounding under tight compute and resolution budgets. Standard vision-language models (VLMs) formulate click localizat",
+      "url": "https://huggingface.co/papers/2612.00985"
+    },
+    {
+      "title": "Multi-module GRPO: Composing Policy Gradients and Prompt Optimization\n  for Language Model Programs",
+      "authors": "Unknown",
+      "abstract": "mmGRPO, a multi-module extension of GRPO, enhances accuracy in modular AI systems by optimizing LM calls and prompts across various tasks. 13 authors · Published on Aug 6, 2025 Upvote 7 GitHub 39.9k arXiv Page  mmGRPO, a multi-module extens",
+      "url": "https://huggingface.co/papers/2508.04660"
+    },
+    {
+      "title": "OCR Without Neural Nets",
+      "authors": "Unknown",
+      "abstract": "Submitted by Yesianrohn  Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box.  is an ambitious experiment in making the entire act of reading ",
+      "url": "https://huggingface.co/papers/2612.47867"
+    },
+    {
+      "title": "Native and Compact Structured Latents for 3D Generation",
+      "authors": "Unknown",
+      "abstract": "A new sparse voxel representation called O-Voxel enables high-quality 3D generative modeling with efficient inference and robust topology handling. Microsoft · Published on Dec 16, 2025 Upvote 11 GitHub 14.3k arXiv Page  A new sparse voxel ",
+      "url": "https://huggingface.co/papers/2512.14692"
+    },
+    {
       "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
       "authors": "Unknown",
       "abstract": "Submitted by ChengCui  PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the r",
       "url": "https://huggingface.co/papers/2612.04209"
+    },
+    {
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "authors": "Unknown",
+      "abstract": "Submitted by akhaliq  Mem0, a memory-centric architecture with graph-based memory, enhances long-term conversational coherence in LLMs by efficiently extracting, consolidating, and retrieving information, outperforming existing memory syste",
+      "url": "https://huggingface.co/papers/2504.19413"
+    },
+    {
+      "title": "SmolDocling: An ultra-compact vision-language model for end-to-end\n  multi-modal document conversion",
+      "authors": "Unknown",
+      "abstract": "Submitted by andito  SmolDocling is a compact vision-language model that performs end-to-end document conversion with robust performance across various document types using 256M parameters and a new markup format. IBM Granite · Published on",
+      "url": "https://huggingface.co/papers/2503.11576"
+    },
+    {
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "authors": "Unknown",
+      "abstract": "Submitted by YunxinLi  A scalable framework synthesizes audio-visual full-duplex dialogue from real-world videos, and a benchmark with fine-tuned MiniCPM-o 4.5 shows improved visually grounded intent tracking and self-revision. SLAI-AITP · ",
+      "url": "https://huggingface.co/papers/2612.46430"
     },
     {
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
@@ -714,16 +240,10 @@
       "url": "https://huggingface.co/papers/2612.41443"
     },
     {
-      "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
       "authors": "Unknown",
-      "abstract": "Submitted by henryht11111  Graphical user interface (GUI) agents operating on real mobile devices require accurate visual grounding under tight compute and resolution budgets. Standard vision-language models (VLMs) formulate click localizat",
-      "url": "https://huggingface.co/papers/2612.00985"
-    },
-    {
-      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
-      "authors": "Unknown",
-      "abstract": "Submitted by akhaliq  Mem0, a memory-centric architecture with graph-based memory, enhances long-term conversational coherence in LLMs by efficiently extracting, consolidating, and retrieving information, outperforming existing memory syste",
-      "url": "https://huggingface.co/papers/2504.19413"
+      "abstract": "Submitted by lgy0404  Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed,",
+      "url": "https://huggingface.co/papers/2610.08699"
     },
     {
       "title": "HuggingFace's Transformers: State-of-the-art Natural Language Processing",
@@ -734,7 +254,7 @@
     {
       "title": "One Model to Rig Them All: Diverse Skeleton Rigging with UniRig",
       "authors": "Unknown",
-      "abstract": "UniRig is a framework using autoregressive models and cross-attention for automated skeletal rigging, achieving high accuracy across diverse 3D models. 5 authors · Published on Apr 16, 2025 Upvote - GitHub 3.08k arXiv Page  UniRig is a fram",
+      "abstract": "UniRig is a framework using autoregressive models and cross-attention for automated skeletal rigging, achieving high accuracy across diverse 3D models. 5 authors · Published on Apr 16, 2025 Upvote - GitHub 3.12k arXiv Page  UniRig is a fram",
       "url": "https://huggingface.co/papers/2504.12451"
     },
     {
@@ -744,16 +264,10 @@
       "url": "https://huggingface.co/papers/2612.24780"
     },
     {
-      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "title": "Bitnet.cpp: Efficient Edge Inference for Ternary LLMs",
       "authors": "Unknown",
-      "abstract": "Submitted by WaltonFuture  In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in t",
-      "url": "https://huggingface.co/papers/2612.32252"
-    },
-    {
-      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
-      "authors": "Unknown",
-      "abstract": "PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations. 4",
-      "url": "https://huggingface.co/papers/2604.05018"
+      "abstract": "Bitnet.cpp enhances edge inference for ternary LLMs using a novel mixed-precision matrix multiplication library, achieving significant speed improvements over baselines. 10 authors · Published on Feb 17, 2025 Upvote 22 GitHub 43.2k arXiv Pa",
+      "url": "https://huggingface.co/papers/2502.11880"
     },
     {
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
@@ -762,28 +276,16 @@
       "url": "https://huggingface.co/papers/2612.29558"
     },
     {
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "authors": "Unknown",
+      "abstract": "PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations. 4",
+      "url": "https://huggingface.co/papers/2604.05018"
+    },
+    {
       "title": "Kronos: A Foundation Model for the Language of Financial Markets",
       "authors": "Unknown",
       "abstract": "Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset. 7 authors · Publ",
       "url": "https://huggingface.co/papers/2508.02739"
-    },
-    {
-      "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
-      "authors": "Unknown",
-      "abstract": "Submitted by lgy0404  Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed,",
-      "url": "https://huggingface.co/papers/2610.08699"
-    },
-    {
-      "title": "Bitnet.cpp: Efficient Edge Inference for Ternary LLMs",
-      "authors": "Unknown",
-      "abstract": "Bitnet.cpp enhances edge inference for ternary LLMs using a novel mixed-precision matrix multiplication library, achieving significant speed improvements over baselines. 10 authors · Published on Feb 17, 2025 Upvote 22 GitHub 43.2k arXiv Pa",
-      "url": "https://huggingface.co/papers/2502.11880"
-    },
-    {
-      "title": "Multi-module GRPO: Composing Policy Gradients and Prompt Optimization\n  for Language Model Programs",
-      "authors": "Unknown",
-      "abstract": "mmGRPO, a multi-module extension of GRPO, enhances accuracy in modular AI systems by optimizing LM calls and prompts across various tasks. 13 authors · Published on Aug 6, 2025 Upvote 7 GitHub 39.8k arXiv Page  mmGRPO, a multi-module extens",
-      "url": "https://huggingface.co/papers/2508.04660"
     },
     {
       "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
@@ -792,10 +294,10 @@
       "url": "https://huggingface.co/papers/2612.38632"
     },
     {
-      "title": "SmolDocling: An ultra-compact vision-language model for end-to-end\n  multi-modal document conversion",
+      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
       "authors": "Unknown",
-      "abstract": "Submitted by andito  SmolDocling is a compact vision-language model that performs end-to-end document conversion with robust performance across various document types using 256M parameters and a new markup format. IBM Granite · Published on",
-      "url": "https://huggingface.co/papers/2503.11576"
+      "abstract": "Submitted by WaltonFuture  In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in t",
+      "url": "https://huggingface.co/papers/2612.32252"
     },
     {
       "title": "PyTorch Distributed: Experiences on Accelerating Data Parallel Training",
@@ -810,10 +312,10 @@
       "url": "https://huggingface.co/papers/2612.12697"
     },
     {
-      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
       "authors": "Unknown",
-      "abstract": "Submitted by ddnirvana  Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can ca",
-      "url": "https://huggingface.co/papers/2612.20556"
+      "abstract": "Submitted by zbhpku  Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and lar",
+      "url": "https://huggingface.co/papers/2612.03822"
     },
     {
       "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
@@ -822,34 +324,10 @@
       "url": "https://huggingface.co/papers/2501.13956"
     },
     {
-      "title": "AgentScope 1.0: A Developer-Centric Framework for Building Agentic\n  Applications",
-      "authors": "Unknown",
-      "abstract": "Submitted by taesiri  AgentScope enhances agentic applications by providing flexible tool-based interactions, unified interfaces, and advanced infrastructure based on the ReAct paradigm, supporting efficient and safe development and deploym",
-      "url": "https://huggingface.co/papers/2508.16279"
-    },
-    {
       "title": "Qwen3-TTS Technical Report",
       "authors": "Unknown",
       "abstract": "Submitted by taesiri  The Qwen3-TTS series presents advanced multilingual text-to-speech models with voice cloning and controllable speech generation capabilities, utilizing dual-track LM architecture and specialized speech tokenizers for e",
       "url": "https://huggingface.co/papers/2601.15621"
-    },
-    {
-      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-      "authors": "Unknown",
-      "abstract": "Submitted by espen123  Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal o",
-      "url": "https://huggingface.co/papers/2612.34357"
-    },
-    {
-      "title": "Very Large-Scale Multi-Agent Simulation in AgentScope",
-      "authors": "Unknown",
-      "abstract": "Submitted by akhaliq  Enhancements to the AgentScope platform improve scalability, efficiency, and ease of use for large-scale multi-agent simulations through distributed mechanisms, flexible environments, and user-friendly tools. 8 authors",
-      "url": "https://huggingface.co/papers/2407.17789"
-    },
-    {
-      "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
-      "authors": "Unknown",
-      "abstract": "Submitted by OneCreamBox  A dynamic looped mixture-of-experts diffusion transformer reuses shared parameters and varies compute across noise levels, improving image generation quality under matched budgets. 4 authors · Published on Nov 23, ",
-      "url": "https://huggingface.co/papers/2611.30844"
     },
     {
       "title": "Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D\n  Assets Generation",
@@ -858,23 +336,29 @@
       "url": "https://huggingface.co/papers/2501.12202"
     },
     {
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "authors": "Unknown",
-      "abstract": "Submitted by binxia  DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using a vision-language model, an RGBA diffusi",
-      "url": "https://huggingface.co/papers/2612.43775"
-    },
-    {
       "title": "OmniEdu: Open Foundation Models for Learning and Teaching",
       "authors": "Unknown",
       "abstract": "Submitted by lhpku20010120  OmniEdu is a family of instruction-tuned educational foundation models that improve K-12 problem solving, curriculum understanding, and tutoring through capability-balanced training data. Peking University · Publ",
       "url": "https://huggingface.co/papers/2609.23088"
+    },
+    {
+      "title": "Very Large-Scale Multi-Agent Simulation in AgentScope",
+      "authors": "Unknown",
+      "abstract": "Submitted by akhaliq  Enhancements to the AgentScope platform improve scalability, efficiency, and ease of use for large-scale multi-agent simulations through distributed mechanisms, flexible environments, and user-friendly tools. 8 authors",
+      "url": "https://huggingface.co/papers/2407.17789"
+    },
+    {
+      "title": "AgentScope 1.0: A Developer-Centric Framework for Building Agentic\n  Applications",
+      "authors": "Unknown",
+      "abstract": "Submitted by taesiri  AgentScope enhances agentic applications by providing flexible tool-based interactions, unified interfaces, and advanced infrastructure based on the ReAct paradigm, supporting efficient and safe development and deploym",
+      "url": "https://huggingface.co/papers/2508.16279"
     }
   ],
-  "lastUpdated": "2026-12-31T13:20:51.026260",
+  "lastUpdated": "2027-01-01T04:51:05.283833",
   "totals": {
-    "daily": 44,
+    "daily": 4,
     "weekly": 0,
-    "monthly": 50,
+    "monthly": 4,
     "trending": 50
   }
 }
