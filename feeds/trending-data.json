@@ -2,11 +2,11 @@
   "daily": [
     {
       "name": "physicsdolphin /nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
-      "stars": "9,845",
-      "forks": "658",
-      "starsToday": "1,564",
+      "stars": "10,454",
+      "forks": "689",
+      "starsToday": "1,978",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "builtBy": [
         "@physicsdolphin",
@@ -17,108 +17,12 @@
       ]
     },
     {
-      "name": "mattpocock /skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": "365,046",
-      "forks": "30,861",
-      "starsToday": "1,051",
-      "url": "https://github.com/mattpocock/skills",
-      "builtBy": [
-        "@mattpocock",
-        "@claude",
-        "@github-actions",
-        "@joelhooks",
-        "@shitratgit"
-      ]
-    },
-    {
-      "name": "firecrawl /firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "stars": "228,486",
-      "forks": "11,929",
-      "starsToday": "909",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "builtBy": [
-        "@mogery",
-        "@nickscamara",
-        "@rafaelsideguide",
-        "@abimaelmartell",
-        "@capy-ai"
-      ]
-    },
-    {
-      "name": "t8y2 /motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "stars": "7,018",
-      "forks": "635",
-      "starsToday": "124",
-      "url": "https://github.com/t8y2/motty",
-      "builtBy": [
-        "@t8y2",
-        "@DeanCen",
-        "@Ezreal-byte",
-        "@docooler",
-        "@ken0912"
-      ]
-    },
-    {
-      "name": "AlexsJones /llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "stars": "42,533",
-      "forks": "2,816",
-      "starsToday": "45",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "builtBy": [
-        "@AlexsJones",
-        "@claude",
-        "@dependabot",
-        "@github-actions",
-        "@three-foxes-in-a-trenchcoat"
-      ]
-    },
-    {
-      "name": "OpenBMB /MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "language": "Python",
-      "stars": "28,413",
-      "forks": "2,230",
-      "starsToday": "362",
-      "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "builtBy": [
-        "@yiranyyu",
-        "@tc-mb",
-        "@iceflame89",
-        "@yaoyuanTHU",
-        "@YuzaChongyi"
-      ]
-    },
-    {
-      "name": "KeygraphHQ /shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars": "56,524",
-      "forks": "6,657",
-      "starsToday": "444",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "builtBy": [
-        "@ajmallesh",
-        "@ezl-keygraph",
-        "@claude",
-        "@keygraphVarun",
-        "@george-keygraph"
-      ]
-    },
-    {
       "name": "soxoj /maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": "43,868",
-      "forks": "3,632",
-      "starsToday": "684",
+      "stars": "44,110",
+      "forks": "3,652",
+      "starsToday": "832",
       "url": "https://github.com/soxoj/maigret",
       "builtBy": [
         "@soxoj",
@@ -128,92 +32,12 @@
       ]
     },
     {
-      "name": "google /osv-scanner",
-      "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
-      "language": "Go",
-      "stars": "12,699",
-      "forks": "983",
-      "starsToday": "144",
-      "url": "https://github.com/google/osv-scanner",
-      "builtBy": [
-        "@G-Rath",
-        "@another-rex",
-        "@renovate-bot",
-        "@osv-robot",
-        "@cuixq"
-      ]
-    },
-    {
-      "name": "LadybirdBrowser /ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars": "73,674",
-      "forks": "3,563",
-      "starsToday": "161",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "builtBy": [
-        "@awesomekling",
-        "@trflynn89",
-        "@kalenikaliaksandr",
-        "@shannonbooth",
-        "@AtkinsSJ"
-      ]
-    },
-    {
-      "name": "unslothai /unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars": "86,653",
-      "forks": "8,137",
-      "starsToday": "200",
-      "url": "https://github.com/unslothai/unsloth",
-      "builtBy": [
-        "@danielhanchen",
-        "@pre-commit-ci",
-        "@shimmyshimmer",
-        "@NilayYadav",
-        "@oobabooga"
-      ]
-    },
-    {
-      "name": "huggingface /speech-to-speech",
-      "description": "Build voice agents with open-source models",
-      "language": "Python",
-      "stars": "14,826",
-      "forks": "1,817",
-      "starsToday": "195",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "builtBy": [
-        "@andimarafioti",
-        "@jackboyla",
-        "@eustlb",
-        "@A-Mahla",
-        "@salignatmoandal"
-      ]
-    },
-    {
-      "name": "hatchet-dev /hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "language": "Go",
-      "stars": "9,196",
-      "forks": "624",
-      "starsToday": "309",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "builtBy": [
-        "@dependabot",
-        "@abelanger5",
-        "@mrkaye97",
-        "@grutt",
-        "@mnafees"
-      ]
-    },
-    {
       "name": "NVIDIA /SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
-      "stars": "5,978",
-      "forks": "528",
-      "starsToday": "177",
+      "stars": "6,204",
+      "forks": "535",
+      "starsToday": "783",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "builtBy": [
         "@rng1995",
@@ -224,19 +48,195 @@
       ]
     },
     {
-      "name": "DavidHDev /react-bits",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "language": "JavaScript",
-      "stars": "56,828",
-      "forks": "2,968",
-      "starsToday": "397",
-      "url": "https://github.com/DavidHDev/react-bits",
+      "name": "firecrawl /firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": "228,875",
+      "forks": "11,953",
+      "starsToday": "1,120",
+      "url": "https://github.com/firecrawl/firecrawl",
       "builtBy": [
-        "@DavidHDev",
-        "@EnderRomantice",
-        "@PedroMarianoAlmeida",
-        "@Copilot",
-        "@joyalgeorgekj"
+        "@mogery",
+        "@nickscamara",
+        "@rafaelsideguide",
+        "@abimaelmartell",
+        "@capy-ai"
+      ]
+    },
+    {
+      "name": "hatchet-dev /hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": "9,301",
+      "forks": "631",
+      "starsToday": "403",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "builtBy": [
+        "@dependabot",
+        "@abelanger5",
+        "@mrkaye97",
+        "@grutt",
+        "@mnafees"
+      ]
+    },
+    {
+      "name": "mattpocock /skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "365,571",
+      "forks": "30,896",
+      "starsToday": "1,518",
+      "url": "https://github.com/mattpocock/skills",
+      "builtBy": [
+        "@mattpocock",
+        "@claude",
+        "@github-actions",
+        "@joelhooks",
+        "@shitratgit"
+      ]
+    },
+    {
+      "name": "shinyobjectz /raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": "10,554",
+      "forks": "750",
+      "starsToday": "1,014",
+      "url": "https://github.com/shinyobjectz/raea",
+      "builtBy": [
+        "@shinyobjectz",
+        "@claude",
+        "@Sarverott",
+        "@JimGHTB12",
+        "@SirSicard"
+      ]
+    },
+    {
+      "name": "LadybirdBrowser /ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": "73,782",
+      "forks": "3,565",
+      "starsToday": "399",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "builtBy": [
+        "@awesomekling",
+        "@trflynn89",
+        "@kalenikaliaksandr",
+        "@shannonbooth",
+        "@AtkinsSJ"
+      ]
+    },
+    {
+      "name": "AlexsJones /llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": "42,651",
+      "forks": "2,821",
+      "starsToday": "385",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "builtBy": [
+        "@AlexsJones",
+        "@claude",
+        "@dependabot",
+        "@github-actions",
+        "@three-foxes-in-a-trenchcoat"
+      ]
+    },
+    {
+      "name": "anefzaoui /misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "language": "Rust",
+      "stars": "29,260",
+      "forks": "2,366",
+      "starsToday": "383",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "builtBy": [
+        "@anefzaoui",
+        "@claude",
+        "@mdm-fixer",
+        "@La2o",
+        "@zahef"
+      ]
+    },
+    {
+      "name": "storytold /craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "language": "Rust",
+      "stars": "58,884",
+      "forks": "11,375",
+      "starsToday": "848",
+      "url": "https://github.com/storytold/craft-anything",
+      "builtBy": [
+        "@bflatastic",
+        "@Plastic-time",
+        "@Afloat16",
+        "@FredApps",
+        "@claude"
+      ]
+    },
+    {
+      "name": "stanfordnlp /dspy",
+      "description": "DSPy: The framework for programming—not prompting—language models",
+      "language": "Python",
+      "stars": "40,228",
+      "forks": "3,730",
+      "starsToday": "50",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "builtBy": [
+        "@okhat",
+        "@isaacbmiller",
+        "@arnavsinghvi11",
+        "@ampagent",
+        "@krypticmouse"
+      ]
+    },
+    {
+      "name": "monicahq /monica",
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "language": "PHP",
+      "stars": "26,635",
+      "forks": "2,730",
+      "starsToday": "149",
+      "url": "https://github.com/monicahq/monica",
+      "builtBy": [
+        "@djaiss",
+        "@asbiin",
+        "@sylvainmetayer",
+        "@vinnyvinnyvinny",
+        "@claude"
+      ]
+    },
+    {
+      "name": "t8y2 /motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": "7,237",
+      "forks": "652",
+      "starsToday": "644",
+      "url": "https://github.com/t8y2/motty",
+      "builtBy": [
+        "@t8y2",
+        "@DeanCen",
+        "@Ezreal-byte",
+        "@docooler",
+        "@ken0912"
+      ]
+    },
+    {
+      "name": "unslothai /unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": "86,793",
+      "forks": "8,145",
+      "starsToday": "454",
+      "url": "https://github.com/unslothai/unsloth",
+      "builtBy": [
+        "@danielhanchen",
+        "@pre-commit-ci",
+        "@shimmyshimmer",
+        "@NilayYadav",
+        "@oobabooga"
       ]
     }
   ],
@@ -245,8 +245,8 @@
       "name": "0x0funky /agent-sprite-forge",
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
-      "stars": "16,785",
-      "forks": "1,354",
+      "stars": "16,958",
+      "forks": "1,367",
       "starsToday": "9,273",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "builtBy": [
@@ -261,8 +261,8 @@
       "name": "Thysrael /Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": "25,322",
-      "forks": "3,241",
+      "stars": "25,409",
+      "forks": "3,253",
       "starsToday": "7,767",
       "url": "https://github.com/Thysrael/Horizon",
       "builtBy": [
@@ -277,8 +277,8 @@
       "name": "opendatalab /MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": "91,053",
-      "forks": "7,313",
+      "stars": "91,145",
+      "forks": "7,314",
       "starsToday": "5,320",
       "url": "https://github.com/opendatalab/MinerU",
       "builtBy": [
@@ -290,27 +290,11 @@
       ]
     },
     {
-      "name": "kalil0321 /reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": "18,499",
-      "forks": "1,701",
-      "starsToday": "7,012",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "builtBy": [
-        "@kalil0321",
-        "@claude",
-        "@johnson020202",
-        "@maxazure",
-        "@cursoragent"
-      ]
-    },
-    {
       "name": "BitterSecurity /Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": "34,393",
-      "forks": "6,083",
+      "stars": "34,751",
+      "forks": "6,144",
       "starsToday": "9,949",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "builtBy": [
@@ -322,11 +306,43 @@
       ]
     },
     {
+      "name": "kalil0321 /reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": "18,751",
+      "forks": "1,714",
+      "starsToday": "7,012",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "builtBy": [
+        "@kalil0321",
+        "@claude",
+        "@johnson020202",
+        "@maxazure",
+        "@cursoragent"
+      ]
+    },
+    {
+      "name": "shinyobjectz /raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": "10,558",
+      "forks": "750",
+      "starsToday": "3,557",
+      "url": "https://github.com/shinyobjectz/raea",
+      "builtBy": [
+        "@shinyobjectz",
+        "@claude",
+        "@Sarverott",
+        "@JimGHTB12",
+        "@SirSicard"
+      ]
+    },
+    {
       "name": "Panniantong /Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": "132,278",
-      "forks": "11,877",
+      "stars": "132,452",
+      "forks": "11,897",
       "starsToday": "8,655",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "builtBy": [
@@ -341,8 +357,8 @@
       "name": "anhao /ai-pose-gallery-zh",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
-      "stars": "14,042",
-      "forks": "3,504",
+      "stars": "14,120",
+      "forks": "3,519",
       "starsToday": "2,851",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "builtBy": [
@@ -354,43 +370,11 @@
       ]
     },
     {
-      "name": "nextlevelbuilder /ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": "178,067",
-      "forks": "18,380",
-      "starsToday": "6,816",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "builtBy": [
-        "@claude",
-        "@viettranx",
-        "@mrgoonie",
-        "@clark-cant",
-        "@ryrk1020"
-      ]
-    },
-    {
-      "name": "shinyobjectz /raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "stars": "10,368",
-      "forks": "735",
-      "starsToday": "3,557",
-      "url": "https://github.com/shinyobjectz/raea",
-      "builtBy": [
-        "@shinyobjectz",
-        "@claude",
-        "@Sarverott",
-        "@JimGHTB12",
-        "@SirSicard"
-      ]
-    },
-    {
       "name": "sergebulaev /linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars": "9,984",
-      "forks": "1,247",
+      "stars": "10,045",
+      "forks": "1,251",
       "starsToday": "3,072",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "builtBy": [
@@ -404,8 +388,8 @@
       "name": "OpenBMB /VoxCPM",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
-      "stars": "47,302",
-      "forks": "5,337",
+      "stars": "47,359",
+      "forks": "5,343",
       "starsToday": "2,621",
       "url": "https://github.com/OpenBMB/VoxCPM",
       "builtBy": [
@@ -420,8 +404,8 @@
       "name": "bytedance /deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": "88,652",
-      "forks": "12,702",
+      "stars": "88,719",
+      "forks": "12,725",
       "starsToday": "1,784",
       "url": "https://github.com/bytedance/deer-flow",
       "builtBy": [
@@ -433,27 +417,11 @@
       ]
     },
     {
-      "name": "Gamer92000 /echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "stars": "4,964",
-      "forks": "440",
-      "starsToday": "1,356",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "builtBy": [
-        "@Gamer92000",
-        "@claude",
-        "@rafaeljabbour",
-        "@Nt-f",
-        "@baudneo"
-      ]
-    },
-    {
       "name": "NVIDIA /warp",
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
-      "stars": "9,102",
-      "forks": "902",
+      "stars": "9,128",
+      "forks": "906",
       "starsToday": "1,550",
       "url": "https://github.com/NVIDIA/warp",
       "builtBy": [
@@ -463,6 +431,21 @@
         "@actions-user",
         "@c0d1f1ed"
       ]
+    },
+    {
+      "name": "soxoj /maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": "44,112",
+      "forks": "3,653",
+      "starsToday": "1,849",
+      "url": "https://github.com/soxoj/maigret",
+      "builtBy": [
+        "@soxoj",
+        "@dependabot",
+        "@kustermariocoding",
+        "@GeneralTony007"
+      ]
     }
   ],
   "monthly": [
@@ -470,8 +453,8 @@
       "name": "BitterSecurity /Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": "34,393",
-      "forks": "6,083",
+      "stars": "34,751",
+      "forks": "6,144",
       "starsToday": "26,819",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "builtBy": [
@@ -486,8 +469,8 @@
       "name": "Leonxlnx /cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": "17,400",
-      "forks": "1,128",
+      "stars": "17,523",
+      "forks": "1,133",
       "starsToday": "15,627",
       "url": "https://github.com/Leonxlnx/cinetic",
       "builtBy": [
@@ -498,11 +481,27 @@
       ]
     },
     {
+      "name": "magnitudedev /magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": "26,599",
+      "forks": "2,303",
+      "starsToday": "17,272",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "builtBy": [
+        "@anerli",
+        "@thrgreenwald",
+        "@github-actions",
+        "@claude",
+        "@AdzerKI"
+      ]
+    },
+    {
       "name": "jesdga95 /basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": "11,683",
-      "forks": "2,078",
+      "stars": "11,764",
+      "forks": "2,094",
       "starsToday": "9,088",
       "url": "https://github.com/jesdga95/basalt",
       "builtBy": [
@@ -517,8 +516,8 @@
       "name": "0x0funky /agent-sprite-forge",
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
-      "stars": "16,786",
-      "forks": "1,355",
+      "stars": "16,958",
+      "forks": "1,367",
       "starsToday": "10,223",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "builtBy": [
@@ -533,8 +532,8 @@
       "name": "langbot-app /LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": "28,466",
-      "forks": "2,666",
+      "stars": "28,517",
+      "forks": "2,669",
       "starsToday": "9,245",
       "url": "https://github.com/langbot-app/LangBot",
       "builtBy": [
@@ -546,11 +545,27 @@
       ]
     },
     {
+      "name": "kalil0321 /reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": "18,751",
+      "forks": "1,714",
+      "starsToday": "13,093",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "builtBy": [
+        "@kalil0321",
+        "@claude",
+        "@johnson020202",
+        "@maxazure",
+        "@cursoragent"
+      ]
+    },
+    {
       "name": "stablyai /orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": "230,144",
-      "forks": "15,078",
+      "stars": "230,872",
+      "forks": "15,151",
       "starsToday": "81,861",
       "url": "https://github.com/stablyai/orca",
       "builtBy": [
@@ -562,27 +577,11 @@
       ]
     },
     {
-      "name": "BaaRai /ARTEX",
-      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
-      "language": "Go",
-      "stars": "61,973",
-      "forks": "22,395",
-      "starsToday": "34,058",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "builtBy": [
-        "@BaaRai",
-        "@Autumn-27",
-        "@claude",
-        "@sisantaChhatoi",
-        "@renaesop"
-      ]
-    },
-    {
       "name": "Thysrael /Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": "25,322",
-      "forks": "3,241",
+      "stars": "25,409",
+      "forks": "3,253",
       "starsToday": "9,857",
       "url": "https://github.com/Thysrael/Horizon",
       "builtBy": [
@@ -594,25 +593,26 @@
       ]
     },
     {
-      "name": "google-gemini /demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars": "12,493",
-      "forks": "765",
-      "starsToday": "8,586",
-      "url": "https://github.com/google-gemini/demolab",
+      "name": "BaaRai /ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "language": "Go",
+      "stars": "62,288",
+      "forks": "22,501",
+      "starsToday": "34,058",
+      "url": "https://github.com/BaaRai/ARTEX",
       "builtBy": [
-        "@philschmid",
-        "@genevieve-h",
-        "@bebechien",
-        "@ASCCJR"
+        "@BaaRai",
+        "@Autumn-27",
+        "@claude",
+        "@sisantaChhatoi",
+        "@renaesop"
       ]
     },
     {
       "name": "openai /plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": "13,839",
+      "stars": "13,856",
       "forks": "1,598",
       "starsToday": "5,453",
       "url": "https://github.com/openai/plugins",
@@ -625,59 +625,26 @@
       ]
     },
     {
-      "name": "artemnovitckii /claude-animation-skills",
-      "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
-      "language": "HTML",
-      "stars": "5,068",
-      "forks": "781",
-      "starsToday": "3,323",
-      "url": "https://github.com/artemnovitckii/claude-animation-skills",
-      "builtBy": [
-        "@claude",
-        "@artemnovitckii",
-        "@guilinleolee",
-        "@lukedale7776-web",
-        "@lazaak7-arch"
-      ]
-    },
-    {
-      "name": "kalil0321 /reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": "18,499",
-      "forks": "1,701",
-      "starsToday": "13,093",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "builtBy": [
-        "@kalil0321",
-        "@claude",
-        "@johnson020202",
-        "@maxazure",
-        "@cursoragent"
-      ]
-    },
-    {
-      "name": "google-gemini /gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars": "8,991",
-      "forks": "867",
-      "starsToday": "3,993",
-      "url": "https://github.com/google-gemini/gemini-skills",
+      "name": "google-gemini /demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": "12,573",
+      "forks": "775",
+      "starsToday": "8,586",
+      "url": "https://github.com/google-gemini/demolab",
       "builtBy": [
         "@philschmid",
-        "@markmcd",
-        "@Giom-V",
-        "@gemini-code-assist",
-        "@thorwebdev"
+        "@genevieve-h",
+        "@bebechien",
+        "@ASCCJR"
       ]
     },
     {
       "name": "fastrepl /anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": "15,584",
-      "forks": "1,134",
+      "stars": "15,613",
+      "forks": "1,139",
       "starsToday": "5,578",
       "url": "https://github.com/fastrepl/anarlog",
       "builtBy": [
@@ -689,11 +656,27 @@
       ]
     },
     {
+      "name": "artemnovitckii /claude-animation-skills",
+      "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+      "language": "HTML",
+      "stars": "5,175",
+      "forks": "790",
+      "starsToday": "3,323",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "builtBy": [
+        "@claude",
+        "@artemnovitckii",
+        "@guilinleolee",
+        "@lukedale7776-web",
+        "@lazaak7-arch"
+      ]
+    },
+    {
       "name": "ccch1mneyyy /dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": "88,962",
-      "forks": "3,641",
+      "stars": "89,567",
+      "forks": "3,655",
       "starsToday": "54,919",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "builtBy": [
@@ -704,11 +687,27 @@
       ]
     },
     {
+      "name": "google-gemini /gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": "9,016",
+      "forks": "871",
+      "starsToday": "3,993",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "builtBy": [
+        "@philschmid",
+        "@markmcd",
+        "@Giom-V",
+        "@gemini-code-assist",
+        "@thorwebdev"
+      ]
+    },
+    {
       "name": "cursor /plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": "34,493",
-      "forks": "3,670",
+      "stars": "34,692",
+      "forks": "3,696",
       "starsToday": "13,642",
       "url": "https://github.com/cursor/plugins",
       "builtBy": [
@@ -720,43 +719,11 @@
       ]
     },
     {
-      "name": "VoltAgent /awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "Unknown",
-      "stars": "150,420",
-      "forks": "15,878",
-      "starsToday": "20,557",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "builtBy": [
-        "@necatiozmen",
-        "@claude",
-        "@omeraplak",
-        "@doanbactam",
-        "@LeeDoYup"
-      ]
-    },
-    {
-      "name": "wondelai /skills",
-      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
-      "language": "Shell",
-      "stars": "5,120",
-      "forks": "455",
-      "starsToday": "2,209",
-      "url": "https://github.com/wondelai/skills",
-      "builtBy": [
-        "@mjaskolski",
-        "@claude",
-        "@github-actions",
-        "@igorcosta",
-        "@maximebrmd"
-      ]
-    },
-    {
       "name": "mksglu /context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": "45,659",
-      "forks": "3,004",
+      "stars": "45,725",
+      "forks": "3,009",
       "starsToday": "11,168",
       "url": "https://github.com/mksglu/context-mode",
       "builtBy": [
@@ -768,25 +735,11 @@
       ]
     },
     {
-      "name": "MengTo /Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "stars": "15,023",
-      "forks": "1,518",
-      "starsToday": "6,186",
-      "url": "https://github.com/MengTo/Skills",
-      "builtBy": [
-        "@MengTo",
-        "@claude",
-        "@codex"
-      ]
-    },
-    {
       "name": "shanraisshan /claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": "77,598",
-      "forks": "7,437",
+      "stars": "77,648",
+      "forks": "7,439",
       "starsToday": "8,161",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "builtBy": [
@@ -798,27 +751,57 @@
       ]
     },
     {
-      "name": "thesysdev /openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": "29,469",
-      "forks": "1,902",
-      "starsToday": "13,793",
-      "url": "https://github.com/thesysdev/openui",
+      "name": "MengTo /Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": "15,059",
+      "forks": "1,519",
+      "starsToday": "6,186",
+      "url": "https://github.com/MengTo/Skills",
       "builtBy": [
-        "@AbhinRustagi",
-        "@i-subham23",
+        "@MengTo",
         "@claude",
-        "@ankit-thesys",
-        "@zahlekhan"
+        "@codex"
+      ]
+    },
+    {
+      "name": "wondelai /skills",
+      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "language": "Shell",
+      "stars": "5,166",
+      "forks": "456",
+      "starsToday": "2,209",
+      "url": "https://github.com/wondelai/skills",
+      "builtBy": [
+        "@mjaskolski",
+        "@claude",
+        "@github-actions",
+        "@igorcosta",
+        "@maximebrmd"
+      ]
+    },
+    {
+      "name": "VoltAgent /awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Unknown",
+      "stars": "150,613",
+      "forks": "15,890",
+      "starsToday": "20,557",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "builtBy": [
+        "@necatiozmen",
+        "@claude",
+        "@omeraplak",
+        "@doanbactam",
+        "@LeeDoYup"
       ]
     },
     {
       "name": "unslothai /unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": "86,653",
-      "forks": "8,137",
+      "stars": "86,795",
+      "forks": "8,145",
       "starsToday": "6,034",
       "url": "https://github.com/unslothai/unsloth",
       "builtBy": [
@@ -833,8 +816,8 @@
       "name": "Wan-Video /Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
-      "stars": "21,950",
-      "forks": "3,138",
+      "stars": "21,997",
+      "forks": "3,147",
       "starsToday": "2,867",
       "url": "https://github.com/Wan-Video/Wan2.2",
       "builtBy": [
@@ -844,24 +827,8 @@
         "@suruoxi",
         "@helloyongyang"
       ]
-    },
-    {
-      "name": "sickn33 /agentic-awesome-skills",
-      "description": "4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": "56,265",
-      "forks": "8,078",
-      "starsToday": "5,753",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "builtBy": [
-        "@sickn33",
-        "@github-actions",
-        "@sck000",
-        "@WHOISABHISHEKADHIKARI",
-        "@claude"
-      ]
     }
   ],
-  "lastUpdated": "2027-01-02T04:19:30.413784",
-  "totalRepositories": 54
+  "lastUpdated": "2027-01-02T12:29:30.599074",
+  "totalRepositories": 52
 }
